@@ -1,6 +1,44 @@
 {
- "generated_at": "2026-11-28T14:44:30+00:00",
+ "generated_at": "2026-11-29T14:45:02+00:00",
  "sales": [
+  {
+   "saleId": 334,
+   "platform": "facebook",
+   "platformLabel": "Facebook Marketplace",
+   "title": "Milwaukee M12 Heated TOUGHSHELL Jacket Kit XL Gray M100G-21XL New",
+   "soldDate": "2026-11-28",
+   "gross": 149.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": null,
+   "profit": null,
+   "allocations": [
+    {
+     "itemId": 5915,
+     "description": "Milwaukee M12 Heated TOUGHSHELL Jacket Kit XL Gray (M100G-21XL) $149.00",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "saleId": 330,
+   "platform": "facebook",
+   "platformLabel": "Facebook Marketplace",
+   "title": "Avhrit AT636 21V 6 in. Cordless Car Buffer Polisher Kit \u2014 New in Box",
+   "soldDate": "2026-11-28",
+   "gross": 45.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": 25.93,
+   "profit": 19.07,
+   "allocations": [
+    {
+     "itemId": 4625,
+     "description": "Avhrit AT636 21V 6 in. cordless car buffer polisher kit #1",
+     "quantity": 1
+    }
+   ]
+  },
   {
    "saleId": 329,
    "platform": "facebook",
