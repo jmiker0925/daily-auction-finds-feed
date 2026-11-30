@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T14:45:07+00:00",
+ "generated_at": "2026-11-30T14:45:51+00:00",
  "sites": [
   {
    "site": "auctionhub",
@@ -13323,10 +13323,10 @@
        "lotNumber": "",
        "description": "Makita XWT04Z 18V LXT Lithium-Ion Cordless 1/2 in. High Torque Impact Wrench (Tool Only)",
        "quantity": 1,
-       "quantitySold": 0,
+       "quantitySold": 1,
        "hammer": 125.0,
        "allInCost": 138.4,
-       "status": "in_stock"
+       "status": "sold"
       }
      ]
     },
