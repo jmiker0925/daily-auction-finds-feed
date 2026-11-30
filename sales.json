@@ -1,6 +1,82 @@
 {
- "generated_at": "2026-11-29T14:45:02+00:00",
+ "generated_at": "2026-11-30T14:45:49+00:00",
  "sales": [
+  {
+   "saleId": 338,
+   "platform": "facebook",
+   "platformLabel": "Facebook Marketplace",
+   "title": "Ryobi P2507 18V ONE+ HP Brushless Whisper Series 12 in. Chainsaw, tool only (no battery/charger), serial EU22184N070121",
+   "soldDate": "2026-11-29",
+   "gross": 75.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": null,
+   "profit": null,
+   "allocations": [
+    {
+     "itemId": 5630,
+     "description": "Ryobi P2507 18V ONE+ HP Brushless Whisper Series 12 in. Chainsaw (tool only)",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "saleId": 337,
+   "platform": "facebook",
+   "platformLabel": "Facebook Marketplace",
+   "title": "Mac Tools AW135 3/8 Drive Air Impact Tool",
+   "soldDate": "2026-11-29",
+   "gross": 24.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": null,
+   "profit": null,
+   "allocations": [
+    {
+     "itemId": 5440,
+     "description": "Mac Tools 3/8 in. Drive Air Impact Tool (AW135)",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "saleId": 336,
+   "platform": "facebook",
+   "platformLabel": "Facebook Marketplace",
+   "title": "Craftsman V20 6 in. Pruning Chainsaw Kit CMCCS320 - With 5.0Ah Battery & Charger",
+   "soldDate": "2026-11-29",
+   "gross": 65.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": null,
+   "profit": null,
+   "allocations": [
+    {
+     "itemId": 5993,
+     "description": "Craftsman V20 6 in. Pruning Chainsaw Kit CMCCS320 (with charger + 5.0Ah battery)",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "saleId": 335,
+   "platform": "facebook",
+   "platformLabel": "Facebook Marketplace",
+   "title": "Makita XWT04Z 18V LXT 1/2\" High Torque Impact Wrench - Tool Only",
+   "soldDate": "2026-11-29",
+   "gross": 150.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": 138.4,
+   "profit": 11.6,
+   "allocations": [
+    {
+     "itemId": 5767,
+     "description": "Makita XWT04Z 18V LXT Lithium-Ion Cordless 1/2 in. High Torque Impact Wrench (Tool Only)",
+     "quantity": 1
+    }
+   ]
+  },
   {
    "saleId": 334,
    "platform": "facebook",
