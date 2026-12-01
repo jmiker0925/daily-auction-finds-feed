@@ -1,6 +1,25 @@
 {
- "generated_at": "2026-11-30T14:45:49+00:00",
+ "generated_at": "2026-12-01T14:44:55+00:00",
  "sales": [
+  {
+   "saleId": 339,
+   "platform": "facebook",
+   "platformLabel": "Facebook Marketplace",
+   "title": "Kobalt XTR 24-volt Variable Speed Brushless 1/2-in Drive Cordless Impact Wrench Kit",
+   "soldDate": "2026-11-30",
+   "gross": 110.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": 66.4,
+   "profit": 43.6,
+   "allocations": [
+    {
+     "itemId": 4630,
+     "description": "Kobalt XTR 24V MAX brushless 1/2 in. impact wrench kit KXIW 124B-03",
+     "quantity": 1
+    }
+   ]
+  },
   {
    "saleId": 338,
    "platform": "facebook",
