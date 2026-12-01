@@ -1,4 +1,33 @@
 {
- "generatedAt": "2026-11-30T07:43:15.633749-06:00",
- "auctions": []
+ "generatedAt": "2026-12-01T07:43:19.507040-06:00",
+ "auctions": [
+  {
+   "id": "HiBid-Dal75207",
+   "site": "HiBid",
+   "name": "HiBid timed auction \u2014 Dallas, TX 75207 (auction name not captured)",
+   "closeAt": "2027-09-28T19:45:00-05:00",
+   "closeText": "Mon Sep 28, 2:45\u20134:52 PM CDT",
+   "pickup": "Dallas, TX 75207",
+   "lots": [
+    {
+     "lotNumber": "422",
+     "item": "VEVOR 7PCS VMP Pressing Kit (3 jaws, 3 rings)",
+     "category": "Plumbing",
+     "condition": "New",
+     "currentBid": 5,
+     "workingMax": null,
+     "proxyPlaced": null,
+     "allInAtCurrent": 6.22,
+     "status": "Watching",
+     "highBidder": null,
+     "listingUrl": "https://hibid.com/lot/323633146/pressing-kit-with-3-press-jaws--3-press-rings-and-1?ref=lot-list",
+     "closeAt": null,
+     "priority": "Medium",
+     "authorization": "Awaiting Approval",
+     "miles": null,
+     "notes": "New; retail $645; $5.00/1 bid; local pickup only; HUNT-ADJACENT (press jaws kit, not the Milwaukee press tool)"
+    }
+   ]
+  }
+ ]
 }
