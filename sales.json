@@ -1,6 +1,82 @@
 {
- "generated_at": "2026-12-02T14:54:27+00:00",
+ "generated_at": "2026-12-03T14:44:51+00:00",
  "sales": [
+  {
+   "saleId": 343,
+   "platform": "facebook",
+   "platformLabel": "Facebook Marketplace",
+   "title": "Smartech Vehicle Jump Starter and Power Bank with Accessories + Air Compressor + Carrying Case",
+   "soldDate": "2026-12-02",
+   "gross": 40.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": null,
+   "profit": null,
+   "allocations": [
+    {
+     "itemId": 4501,
+     "description": "Smartech Products TECH-50 Power Kit (500A jump starter + power bank + air pump + flashlight)",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "saleId": 342,
+   "platform": "facebook",
+   "platformLabel": "Facebook Marketplace",
+   "title": "",
+   "soldDate": "2026-12-02",
+   "gross": 70.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": null,
+   "profit": null,
+   "allocations": [
+    {
+     "itemId": 6013,
+     "description": "Clorox TurboPro Electrostatic Sprayer (Model 29561)",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "saleId": 340,
+   "platform": "facebook",
+   "platformLabel": "Facebook Marketplace",
+   "title": "Heavy Duty Tow Rope Kit \u2014 1\" x 16 ft, with Storage Bag \u2014 New",
+   "soldDate": "2026-12-02",
+   "gross": 30.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": 11.19,
+   "profit": 18.81,
+   "allocations": [
+    {
+     "itemId": 5368,
+     "description": "Heavy Duty Tow Rope Kit with Storage Bag \u2014 1 in x 16 ft braided rope, reinforced loop ends with protective sleeves",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "saleId": 341,
+   "platform": "ebay",
+   "platformLabel": "eBay",
+   "title": "Noritz Crossover Valve Kit",
+   "soldDate": "2026-12-01",
+   "gross": 54.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": null,
+   "profit": null,
+   "allocations": [
+    {
+     "itemId": 6012,
+     "description": "Noritz Crossover Valve Kit",
+     "quantity": 1
+    }
+   ]
+  },
   {
    "saleId": 339,
    "platform": "facebook",
