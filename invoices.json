@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T14:44:57+00:00",
+ "generated_at": "2026-12-04T14:44:28+00:00",
  "sites": [
   {
    "site": "auctionhub",
@@ -1007,7 +1007,7 @@
        "quantitySold": 0,
        "hammer": 5.0,
        "allInCost": 6.22,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 5740,
@@ -1017,7 +1017,7 @@
        "quantitySold": 0,
        "hammer": 5.0,
        "allInCost": 6.22,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 5741,
@@ -3836,7 +3836,7 @@
        "quantitySold": 0,
        "hammer": 8.5,
        "allInCost": 10.58,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 162,
@@ -4337,7 +4337,7 @@
        "quantitySold": 0,
        "hammer": 8.09,
        "allInCost": 10.07,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 203,
@@ -5094,7 +5094,7 @@
        "quantitySold": 0,
        "hammer": 23.55,
        "allInCost": 29.32,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -5283,7 +5283,7 @@
        "quantitySold": 0,
        "hammer": 3.75,
        "allInCost": 4.67,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 282,
@@ -5353,7 +5353,7 @@
        "quantitySold": 0,
        "hammer": 6.5,
        "allInCost": 8.09,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 289,
@@ -5675,7 +5675,7 @@
        "quantitySold": 0,
        "hammer": 3.75,
        "allInCost": 4.68,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -6351,7 +6351,7 @@
        "quantitySold": 0,
        "hammer": 50.0,
        "allInCost": 62.24,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 368,
@@ -6583,7 +6583,7 @@
        "quantitySold": 9,
        "hammer": 79.6,
        "allInCost": 99.09,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -7395,7 +7395,7 @@
        "quantitySold": 0,
        "hammer": 27.0,
        "allInCost": 33.61,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 448,
@@ -7405,7 +7405,7 @@
        "quantitySold": 0,
        "hammer": 48.0,
        "allInCost": 59.75,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 449,
@@ -7455,7 +7455,7 @@
        "quantitySold": 0,
        "hammer": 3.0,
        "allInCost": 3.73,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 454,
@@ -7508,7 +7508,7 @@
        "quantitySold": 0,
        "hammer": 6.0,
        "allInCost": 7.47,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 459,
@@ -7538,7 +7538,7 @@
        "quantitySold": 0,
        "hammer": 25.0,
        "allInCost": 31.12,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 462,
@@ -7687,7 +7687,7 @@
        "quantitySold": 0,
        "hammer": 6.0,
        "allInCost": null,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 473,
@@ -7717,7 +7717,7 @@
        "quantitySold": 0,
        "hammer": 8.0,
        "allInCost": null,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 476,
@@ -7727,7 +7727,7 @@
        "quantitySold": 0,
        "hammer": 27.0,
        "allInCost": null,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 477,
@@ -7933,7 +7933,7 @@
        "quantitySold": 0,
        "hammer": 6.0,
        "allInCost": 7.47,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 495,
@@ -7973,7 +7973,7 @@
        "quantitySold": 0,
        "hammer": 8.0,
        "allInCost": 9.96,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 499,
@@ -8086,7 +8086,7 @@
        "quantitySold": 0,
        "hammer": 3.01,
        "allInCost": 3.75,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 509,
@@ -8159,7 +8159,7 @@
        "quantitySold": 0,
        "hammer": 46.0,
        "allInCost": 57.26,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 515,
@@ -8169,7 +8169,7 @@
        "quantitySold": 0,
        "hammer": 32.0,
        "allInCost": 39.84,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 516,
@@ -8209,7 +8209,7 @@
        "quantitySold": 0,
        "hammer": 8.0,
        "allInCost": 9.96,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 520,
@@ -8252,7 +8252,7 @@
        "quantitySold": 0,
        "hammer": 3.0,
        "allInCost": 3.73,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 523,
@@ -8272,7 +8272,7 @@
        "quantitySold": 0,
        "hammer": 6.0,
        "allInCost": 7.47,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 525,
@@ -8746,7 +8746,7 @@
        "quantitySold": 0,
        "hammer": 94.0,
        "allInCost": 117.0,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 562,
@@ -8789,7 +8789,7 @@
        "quantitySold": 0,
        "hammer": 39.0,
        "allInCost": 48.55,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 565,
@@ -9134,7 +9134,7 @@
        "quantitySold": 0,
        "hammer": 31.0,
        "allInCost": 38.59,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -9817,7 +9817,7 @@
        "quantitySold": 0,
        "hammer": 36.0,
        "allInCost": null,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 647,
@@ -9827,7 +9827,7 @@
        "quantitySold": 0,
        "hammer": 75.0,
        "allInCost": null,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -9860,7 +9860,7 @@
        "quantitySold": 0,
        "hammer": 14.0,
        "allInCost": 17.43,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 650,
@@ -9956,7 +9956,7 @@
        "quantitySold": 0,
        "hammer": 8.55,
        "allInCost": 10.65,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -10022,7 +10022,7 @@
        "quantitySold": 0,
        "hammer": 31.0,
        "allInCost": 38.59,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 661,
@@ -10032,7 +10032,7 @@
        "quantitySold": 0,
        "hammer": 45.0,
        "allInCost": 56.02,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 662,
@@ -10042,7 +10042,7 @@
        "quantitySold": 0,
        "hammer": 12.25,
        "allInCost": 15.25,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 663,
@@ -10204,7 +10204,7 @@
        "quantitySold": 0,
        "hammer": 46.0,
        "allInCost": 57.26,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -10270,7 +10270,7 @@
        "quantitySold": 0,
        "hammer": 4.0,
        "allInCost": 4.98,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 678,
@@ -10326,7 +10326,7 @@
        "quantitySold": 0,
        "hammer": 42.0,
        "allInCost": 52.29,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 681,
@@ -10376,7 +10376,7 @@
        "quantitySold": 0,
        "hammer": 36.0,
        "allInCost": 44.82,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 686,
@@ -10406,7 +10406,7 @@
        "quantitySold": 0,
        "hammer": 55.0,
        "allInCost": 68.47,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 689,
@@ -10416,7 +10416,7 @@
        "quantitySold": 0,
        "hammer": 41.0,
        "allInCost": 51.04,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -10502,7 +10502,7 @@
        "quantitySold": 0,
        "hammer": 5.5,
        "allInCost": 6.85,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 696,
@@ -10522,7 +10522,7 @@
        "quantitySold": 0,
        "hammer": 12.55,
        "allInCost": 15.62,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 698,
@@ -10532,7 +10532,7 @@
        "quantitySold": 0,
        "hammer": 9.0,
        "allInCost": 11.2,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -10638,7 +10638,7 @@
        "quantitySold": 0,
        "hammer": 55.01,
        "allInCost": 68.48,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -10691,7 +10691,7 @@
        "quantitySold": 0,
        "hammer": 1.0,
        "allInCost": 1.24,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -10770,7 +10770,7 @@
        "quantitySold": 0,
        "hammer": 3.0,
        "allInCost": 3.74,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -10876,7 +10876,7 @@
        "quantitySold": 0,
        "hammer": 17.0,
        "allInCost": 21.16,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 723,
@@ -10926,7 +10926,7 @@
        "quantitySold": 0,
        "hammer": 25.5,
        "allInCost": 31.74,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 728,
@@ -10936,7 +10936,7 @@
        "quantitySold": 0,
        "hammer": 57.5,
        "allInCost": 71.58,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 729,
@@ -11258,7 +11258,7 @@
        "quantitySold": 0,
        "hammer": 45.05,
        "allInCost": null,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 756,
@@ -11278,7 +11278,7 @@
        "quantitySold": 0,
        "hammer": 37.5,
        "allInCost": null,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -11474,7 +11474,7 @@
        "quantitySold": 0,
        "hammer": 8.5,
        "allInCost": null,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 778,
@@ -11494,7 +11494,7 @@
        "quantitySold": 0,
        "hammer": 37.5,
        "allInCost": null,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 780,
@@ -11524,7 +11524,7 @@
        "quantitySold": 0,
        "hammer": 70.0,
        "allInCost": null,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -11547,7 +11547,7 @@
        "quantitySold": 0,
        "hammer": 15.0,
        "allInCost": 18.67,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 765,
@@ -11640,7 +11640,7 @@
        "quantitySold": 0,
        "hammer": 3.36,
        "allInCost": null,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 789,
@@ -11650,7 +11650,7 @@
        "quantitySold": 0,
        "hammer": 23.37,
        "allInCost": null,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 790,
@@ -11793,7 +11793,7 @@
        "quantitySold": 0,
        "hammer": 99.99,
        "allInCost": 124.47,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 803,
@@ -11846,7 +11846,7 @@
        "quantitySold": 0,
        "hammer": 8.0,
        "allInCost": 9.96,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 807,
@@ -11866,7 +11866,7 @@
        "quantitySold": 0,
        "hammer": 21.0,
        "allInCost": 26.14,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 809,
@@ -11896,7 +11896,7 @@
        "quantitySold": 0,
        "hammer": 13.1,
        "allInCost": 16.31,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 812,
@@ -11979,7 +11979,7 @@
        "quantitySold": 0,
        "hammer": 13.0,
        "allInCost": 16.18,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 819,
@@ -11999,7 +11999,7 @@
        "quantitySold": 0,
        "hammer": 30.98,
        "allInCost": 38.57,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 821,
@@ -12019,7 +12019,7 @@
        "quantitySold": 0,
        "hammer": 7.0,
        "allInCost": 8.71,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 823,
@@ -12122,7 +12122,7 @@
        "quantitySold": 0,
        "hammer": 10.0,
        "allInCost": 12.46,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -12261,7 +12261,7 @@
        "quantitySold": 0,
        "hammer": 75.01,
        "allInCost": 93.38,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 842,
@@ -12311,7 +12311,7 @@
        "quantitySold": 0,
        "hammer": 9.51,
        "allInCost": 11.84,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 847,
@@ -12364,7 +12364,7 @@
        "quantitySold": 0,
        "hammer": 11.0,
        "allInCost": null,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 851,
@@ -12480,7 +12480,7 @@
        "quantitySold": 0,
        "hammer": 33.35,
        "allInCost": 41.52,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 857,
@@ -12573,7 +12573,7 @@
        "quantitySold": 0,
        "hammer": 41.0,
        "allInCost": 51.04,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 878,
@@ -12583,7 +12583,7 @@
        "quantitySold": 0,
        "hammer": 17.0,
        "allInCost": 21.16,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 879,
@@ -12646,7 +12646,7 @@
        "quantitySold": 0,
        "hammer": 47.5,
        "allInCost": 59.13,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 869,
@@ -12676,7 +12676,7 @@
        "quantitySold": 0,
        "hammer": 50.0,
        "allInCost": 62.24,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 872,
@@ -12706,7 +12706,7 @@
        "quantitySold": 0,
        "hammer": 55.0,
        "allInCost": 68.47,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 875,
@@ -12716,7 +12716,7 @@
        "quantitySold": 0,
        "hammer": 45.0,
        "allInCost": 56.02,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -12862,7 +12862,7 @@
        "quantitySold": 0,
        "hammer": 38.0,
        "allInCost": null,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 893,
@@ -12872,7 +12872,7 @@
        "quantitySold": 0,
        "hammer": 30.5,
        "allInCost": null,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 894,
@@ -12945,7 +12945,7 @@
        "quantitySold": 0,
        "hammer": 25.0,
        "allInCost": 31.12,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 903,
@@ -12955,7 +12955,7 @@
        "quantitySold": 0,
        "hammer": 35.0,
        "allInCost": 43.57,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 904,
@@ -12965,7 +12965,7 @@
        "quantitySold": 0,
        "hammer": 20.0,
        "allInCost": 24.89,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -13061,7 +13061,7 @@
        "quantitySold": 0,
        "hammer": 62.5,
        "allInCost": 77.8,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 909,
@@ -13101,7 +13101,7 @@
        "quantitySold": 0,
        "hammer": 24.0,
        "allInCost": 29.88,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 913,
@@ -13131,7 +13131,7 @@
        "quantitySold": 0,
        "hammer": 35.0,
        "allInCost": 43.57,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 916,
@@ -13274,7 +13274,7 @@
        "quantitySold": 0,
        "hammer": 43.5,
        "allInCost": 54.15,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 929,
@@ -13556,7 +13556,7 @@
        "quantitySold": 0,
        "hammer": 12.0,
        "allInCost": 12.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -13924,7 +13924,7 @@
        "quantitySold": 0,
        "hammer": 20.25,
        "allInCost": 20.25,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -14384,7 +14384,7 @@
        "quantitySold": 0,
        "hammer": 84.41,
        "allInCost": 84.41,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -14545,7 +14545,7 @@
        "quantitySold": 0,
        "hammer": 2.5,
        "allInCost": 2.5,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -14591,7 +14591,7 @@
        "quantitySold": 0,
        "hammer": 49.93,
        "allInCost": 49.93,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -15097,7 +15097,7 @@
        "quantitySold": 0,
        "hammer": 43.46,
        "allInCost": 43.46,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -15350,7 +15350,7 @@
        "quantitySold": 0,
        "hammer": 43.46,
        "allInCost": 43.46,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -15856,7 +15856,7 @@
        "quantitySold": 0,
        "hammer": 239.0,
        "allInCost": 239.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -16224,7 +16224,7 @@
        "quantitySold": 0,
        "hammer": 29.65,
        "allInCost": 29.65,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -16362,7 +16362,7 @@
        "quantitySold": 0,
        "hammer": 37.95,
        "allInCost": 37.95,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -16546,7 +16546,7 @@
        "quantitySold": 0,
        "hammer": 59.21,
        "allInCost": 59.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -16615,7 +16615,7 @@
        "quantitySold": 0,
        "hammer": 24.29,
        "allInCost": 24.29,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -16822,7 +16822,7 @@
        "quantitySold": 0,
        "hammer": 56.13,
        "allInCost": 56.13,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -16983,7 +16983,7 @@
        "quantitySold": 0,
        "hammer": 17.21,
        "allInCost": 17.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -17397,7 +17397,7 @@
        "quantitySold": 0,
        "hammer": 18.21,
        "allInCost": 18.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -17558,7 +17558,7 @@
        "quantitySold": 0,
        "hammer": 11.0,
        "allInCost": 11.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -18524,7 +18524,7 @@
        "quantitySold": 0,
        "hammer": 38.21,
        "allInCost": 38.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -18823,7 +18823,7 @@
        "quantitySold": 0,
        "hammer": 38.21,
        "allInCost": 38.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -19168,7 +19168,7 @@
        "quantitySold": 0,
        "hammer": 42.46,
        "allInCost": 42.46,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -19950,7 +19950,7 @@
        "quantitySold": 0,
        "hammer": 44.21,
        "allInCost": 44.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -19996,7 +19996,7 @@
        "quantitySold": 0,
        "hammer": 34.21,
        "allInCost": 34.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -20065,7 +20065,7 @@
        "quantitySold": 0,
        "hammer": 44.21,
        "allInCost": 44.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -20341,7 +20341,7 @@
        "quantitySold": 0,
        "hammer": 89.28,
        "allInCost": 89.28,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -20387,7 +20387,7 @@
        "quantitySold": 0,
        "hammer": 34.21,
        "allInCost": 34.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -20617,7 +20617,7 @@
        "quantitySold": 0,
        "hammer": 33.46,
        "allInCost": 33.46,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -21215,7 +21215,7 @@
        "quantitySold": 0,
        "hammer": 30.8,
        "allInCost": 30.8,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -21238,7 +21238,7 @@
        "quantitySold": 0,
        "hammer": 11.48,
        "allInCost": 11.48,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -21330,7 +21330,7 @@
        "quantitySold": 0,
        "hammer": 20.0,
        "allInCost": 20.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -21399,7 +21399,7 @@
        "quantitySold": 0,
        "hammer": 25.0,
        "allInCost": 25.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -21445,7 +21445,7 @@
        "quantitySold": 0,
        "hammer": 24.0,
        "allInCost": 24.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -21560,7 +21560,7 @@
        "quantitySold": 0,
        "hammer": 32.8,
        "allInCost": 32.8,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -21951,7 +21951,7 @@
        "quantitySold": 0,
        "hammer": 38.04,
        "allInCost": 38.04,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -23193,7 +23193,7 @@
        "quantitySold": 0,
        "hammer": 21.21,
        "allInCost": 21.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -23377,7 +23377,7 @@
        "quantitySold": 0,
        "hammer": 28.21,
        "allInCost": 28.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -24021,7 +24021,7 @@
        "quantitySold": 0,
        "hammer": 11.0,
        "allInCost": 11.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -24044,7 +24044,7 @@
        "quantitySold": 0,
        "hammer": 7.0,
        "allInCost": 7.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -24297,7 +24297,7 @@
        "quantitySold": 0,
        "hammer": 9.74,
        "allInCost": 9.74,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -25930,7 +25930,7 @@
        "quantitySold": 0,
        "hammer": 28.0,
        "allInCost": 28.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -26091,7 +26091,7 @@
        "quantitySold": 0,
        "hammer": 14.21,
        "allInCost": 14.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -26114,7 +26114,7 @@
        "quantitySold": 0,
        "hammer": 15.76,
        "allInCost": 15.76,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -26137,7 +26137,7 @@
        "quantitySold": 0,
        "hammer": 1.68,
        "allInCost": 1.68,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -26160,7 +26160,7 @@
        "quantitySold": 0,
        "hammer": 3.0,
        "allInCost": 3.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -26183,7 +26183,7 @@
        "quantitySold": 0,
        "hammer": 8.66,
        "allInCost": 8.66,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -26367,7 +26367,7 @@
        "quantitySold": 0,
        "hammer": 44.97,
        "allInCost": 44.97,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -27264,7 +27264,7 @@
        "quantitySold": 0,
        "hammer": 31.21,
        "allInCost": 31.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -27632,7 +27632,7 @@
        "quantitySold": 0,
        "hammer": 23.0,
        "allInCost": 23.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -27908,7 +27908,7 @@
        "quantitySold": 0,
        "hammer": 16.77,
        "allInCost": 16.77,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -28851,7 +28851,7 @@
        "quantitySold": 0,
        "hammer": 54.52,
        "allInCost": 54.52,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -29196,7 +29196,7 @@
        "quantitySold": 0,
        "hammer": 19.21,
        "allInCost": 19.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -29610,7 +29610,7 @@
        "quantitySold": 0,
        "hammer": 0.0,
        "allInCost": 0.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -30484,7 +30484,7 @@
        "quantitySold": 0,
        "hammer": 106.21,
        "allInCost": 106.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -30576,7 +30576,7 @@
        "quantitySold": 0,
        "hammer": 25.21,
        "allInCost": 25.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -31197,7 +31197,7 @@
        "quantitySold": 0,
        "hammer": 78.21,
        "allInCost": 78.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -31220,7 +31220,7 @@
        "quantitySold": 0,
        "hammer": 54.0,
        "allInCost": 54.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -31289,7 +31289,7 @@
        "quantitySold": 0,
        "hammer": 22.0,
        "allInCost": 22.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -31381,7 +31381,7 @@
        "quantitySold": 0,
        "hammer": 163.21,
        "allInCost": 163.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -31404,7 +31404,7 @@
        "quantitySold": 0,
        "hammer": 152.0,
        "allInCost": 152.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -31841,7 +31841,7 @@
        "quantitySold": 0,
        "hammer": 83.0,
        "allInCost": 83.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -32278,7 +32278,7 @@
        "quantitySold": 0,
        "hammer": 54.21,
        "allInCost": 54.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -32301,7 +32301,7 @@
        "quantitySold": 0,
        "hammer": 22.0,
        "allInCost": 22.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -32324,7 +32324,7 @@
        "quantitySold": 0,
        "hammer": 17.0,
        "allInCost": 17.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -33382,7 +33382,7 @@
        "quantitySold": 0,
        "hammer": 15.34,
        "allInCost": 15.34,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -33405,7 +33405,7 @@
        "quantitySold": 0,
        "hammer": 6.87,
        "allInCost": 6.87,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -33428,7 +33428,7 @@
        "quantitySold": 0,
        "hammer": 6.0,
        "allInCost": 6.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -33451,7 +33451,7 @@
        "quantitySold": 0,
        "hammer": 11.0,
        "allInCost": 11.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -33474,7 +33474,7 @@
        "quantitySold": 0,
        "hammer": 16.0,
        "allInCost": 16.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -33497,7 +33497,7 @@
        "quantitySold": 0,
        "hammer": 10.0,
        "allInCost": 10.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -33520,7 +33520,7 @@
        "quantitySold": 0,
        "hammer": 5.0,
        "allInCost": 5.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -33543,7 +33543,7 @@
        "quantitySold": 0,
        "hammer": 6.0,
        "allInCost": 6.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -34394,7 +34394,7 @@
        "quantitySold": 0,
        "hammer": 27.9,
        "allInCost": 27.9,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -34417,7 +34417,7 @@
        "quantitySold": 0,
        "hammer": 69.95,
        "allInCost": 69.95,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -34440,7 +34440,7 @@
        "quantitySold": 0,
        "hammer": 35.14,
        "allInCost": 35.14,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -34463,7 +34463,7 @@
        "quantitySold": 0,
        "hammer": 20.54,
        "allInCost": 20.54,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -34486,7 +34486,7 @@
        "quantitySold": 0,
        "hammer": 70.5,
        "allInCost": 70.5,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -34739,7 +34739,7 @@
        "quantitySold": 0,
        "hammer": 4.0,
        "allInCost": 4.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -35176,7 +35176,7 @@
        "quantitySold": 0,
        "hammer": 44.21,
        "allInCost": 44.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -35291,7 +35291,7 @@
        "quantitySold": 0,
        "hammer": 55.36,
        "allInCost": 55.36,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -35314,7 +35314,7 @@
        "quantitySold": 0,
        "hammer": 385.09,
        "allInCost": 385.09,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -36257,7 +36257,7 @@
        "quantitySold": 0,
        "hammer": 149.0,
        "allInCost": 149.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -36372,7 +36372,7 @@
        "quantitySold": 0,
        "hammer": 38.87,
        "allInCost": 38.87,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -36487,7 +36487,7 @@
        "quantitySold": 0,
        "hammer": 55.21,
        "allInCost": 55.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -37016,7 +37016,7 @@
        "quantitySold": 0,
        "hammer": 31.21,
        "allInCost": 31.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -37154,7 +37154,7 @@
        "quantitySold": 0,
        "hammer": 65.85,
        "allInCost": 65.85,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -37545,7 +37545,7 @@
        "quantitySold": 0,
        "hammer": 32.48,
        "allInCost": 32.48,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -37614,7 +37614,7 @@
        "quantitySold": 0,
        "hammer": 22.0,
        "allInCost": 22.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -37637,7 +37637,7 @@
        "quantitySold": 0,
        "hammer": 21.0,
        "allInCost": 21.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -38235,7 +38235,7 @@
        "quantitySold": 0,
        "hammer": 6.0,
        "allInCost": 6.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -38373,7 +38373,7 @@
        "quantitySold": 0,
        "hammer": 74.92,
        "allInCost": 74.92,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -38396,7 +38396,7 @@
        "quantitySold": 0,
        "hammer": 146.48,
        "allInCost": 146.48,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -38488,7 +38488,7 @@
        "quantitySold": 0,
        "hammer": 81.18,
        "allInCost": 81.18,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -38810,7 +38810,7 @@
        "quantitySold": 0,
        "hammer": 19.06,
        "allInCost": 19.06,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -38833,7 +38833,7 @@
        "quantitySold": 0,
        "hammer": 19.15,
        "allInCost": 19.15,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -38856,7 +38856,7 @@
        "quantitySold": 0,
        "hammer": 10.44,
        "allInCost": 10.44,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -38902,7 +38902,7 @@
        "quantitySold": 0,
        "hammer": 21.0,
        "allInCost": 21.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -38948,7 +38948,7 @@
        "quantitySold": 0,
        "hammer": 34.0,
        "allInCost": 34.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -39155,7 +39155,7 @@
        "quantitySold": 0,
        "hammer": 54.0,
        "allInCost": 54.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -39569,7 +39569,7 @@
        "quantitySold": 0,
        "hammer": 40.0,
        "allInCost": 40.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -40742,7 +40742,7 @@
        "quantitySold": 0,
        "hammer": 14.0,
        "allInCost": 14.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -40765,7 +40765,7 @@
        "quantitySold": 0,
        "hammer": 86.21,
        "allInCost": 86.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -40788,7 +40788,7 @@
        "quantitySold": 0,
        "hammer": 14.0,
        "allInCost": 14.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -42030,7 +42030,7 @@
        "quantitySold": 0,
        "hammer": 5.0,
        "allInCost": 5.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -43226,7 +43226,7 @@
        "quantitySold": 0,
        "hammer": 14.21,
        "allInCost": 14.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -43249,7 +43249,7 @@
        "quantitySold": 0,
        "hammer": 9.0,
        "allInCost": 9.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -43272,7 +43272,7 @@
        "quantitySold": 0,
        "hammer": 5.0,
        "allInCost": 5.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -43295,7 +43295,7 @@
        "quantitySold": 0,
        "hammer": 5.0,
        "allInCost": 5.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -43318,7 +43318,7 @@
        "quantitySold": 0,
        "hammer": 5.0,
        "allInCost": 5.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -43341,7 +43341,7 @@
        "quantitySold": 0,
        "hammer": 13.0,
        "allInCost": 13.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -43364,7 +43364,7 @@
        "quantitySold": 0,
        "hammer": 33.44,
        "allInCost": 33.44,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -43387,7 +43387,7 @@
        "quantitySold": 0,
        "hammer": 40.66,
        "allInCost": 40.66,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -43410,7 +43410,7 @@
        "quantitySold": 0,
        "hammer": 10.66,
        "allInCost": 10.66,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -43433,7 +43433,7 @@
        "quantitySold": 0,
        "hammer": 12.68,
        "allInCost": 12.68,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -43456,7 +43456,7 @@
        "quantitySold": 0,
        "hammer": 11.66,
        "allInCost": 11.66,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -43502,7 +43502,7 @@
        "quantitySold": 0,
        "hammer": 42.21,
        "allInCost": 42.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -44192,7 +44192,7 @@
        "quantitySold": 0,
        "hammer": 68.21,
        "allInCost": 68.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -44652,7 +44652,7 @@
        "quantitySold": 0,
        "hammer": 3.0,
        "allInCost": 3.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -45043,7 +45043,7 @@
        "quantitySold": 0,
        "hammer": 34.21,
        "allInCost": 34.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -45066,7 +45066,7 @@
        "quantitySold": 0,
        "hammer": 85.76,
        "allInCost": 85.76,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -45089,7 +45089,7 @@
        "quantitySold": 0,
        "hammer": 87.04,
        "allInCost": 87.04,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -45365,7 +45365,7 @@
        "quantitySold": 0,
        "hammer": 19.97,
        "allInCost": 19.97,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -45480,7 +45480,7 @@
        "quantitySold": 0,
        "hammer": 64.69,
        "allInCost": 64.69,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -45526,7 +45526,7 @@
        "quantitySold": 0,
        "hammer": 95.43,
        "allInCost": 95.43,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -45733,7 +45733,7 @@
        "quantitySold": 0,
        "hammer": 10.8,
        "allInCost": 10.8,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -46216,7 +46216,7 @@
        "quantitySold": 0,
        "hammer": 3.41,
        "allInCost": 3.41,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -46653,7 +46653,7 @@
        "quantitySold": 0,
        "hammer": 0.0,
        "allInCost": 0.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -46768,7 +46768,7 @@
        "quantitySold": 0,
        "hammer": 19.0,
        "allInCost": 19.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -47412,7 +47412,7 @@
        "quantitySold": 0,
        "hammer": 123.21,
        "allInCost": 123.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -47711,7 +47711,7 @@
        "quantitySold": 0,
        "hammer": 13.0,
        "allInCost": 13.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -48194,7 +48194,7 @@
        "quantitySold": 0,
        "hammer": 58.21,
        "allInCost": 58.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -48309,7 +48309,7 @@
        "quantitySold": 0,
        "hammer": 20.58,
        "allInCost": 22.29,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -48332,7 +48332,7 @@
        "quantitySold": 0,
        "hammer": 83.86,
        "allInCost": 90.78,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -48516,7 +48516,7 @@
        "quantitySold": 0,
        "hammer": 4.63,
        "allInCost": 5.02,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -48700,7 +48700,7 @@
        "quantitySold": 0,
        "hammer": 70.21,
        "allInCost": 76.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -48815,7 +48815,7 @@
        "quantitySold": 0,
        "hammer": 33.77,
        "allInCost": 36.56,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -49114,7 +49114,7 @@
        "quantitySold": 0,
        "hammer": 5.0,
        "allInCost": 5.41,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -49735,7 +49735,7 @@
        "quantitySold": 0,
        "hammer": 63.0,
        "allInCost": 68.2,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -49758,7 +49758,7 @@
        "quantitySold": 0,
        "hammer": 40.21,
        "allInCost": 43.53,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -50264,7 +50264,7 @@
        "quantitySold": 0,
        "hammer": 53.0,
        "allInCost": 57.37,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -50287,7 +50287,7 @@
        "quantitySold": 0,
        "hammer": 41.0,
        "allInCost": 44.38,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -50471,7 +50471,7 @@
        "quantitySold": 0,
        "hammer": 55.21,
        "allInCost": 59.77,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -50517,7 +50517,7 @@
        "quantitySold": 0,
        "hammer": 8.0,
        "allInCost": 8.66,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -50724,7 +50724,7 @@
        "quantitySold": 0,
        "hammer": 14.58,
        "allInCost": 15.79,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -50747,7 +50747,7 @@
        "quantitySold": 0,
        "hammer": 11.19,
        "allInCost": 12.11,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -50908,7 +50908,7 @@
        "quantitySold": 0,
        "hammer": 15.0,
        "allInCost": 16.24,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -50931,7 +50931,7 @@
        "quantitySold": 0,
        "hammer": 44.0,
        "allInCost": 47.63,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -50954,7 +50954,7 @@
        "quantitySold": 0,
        "hammer": 40.0,
        "allInCost": 43.3,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -51092,7 +51092,7 @@
        "quantitySold": 0,
        "hammer": 35.77,
        "allInCost": 38.73,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -51115,7 +51115,7 @@
        "quantitySold": 0,
        "hammer": 52.0,
        "allInCost": 56.29,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -51276,7 +51276,7 @@
        "quantitySold": 0,
        "hammer": 23.77,
        "allInCost": 25.74,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -51299,7 +51299,7 @@
        "quantitySold": 0,
        "hammer": 16.0,
        "allInCost": 17.32,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -51736,7 +51736,7 @@
        "quantitySold": 0,
        "hammer": 13.0,
        "allInCost": 14.07,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -51874,7 +51874,7 @@
        "quantitySold": 0,
        "hammer": 24.0,
        "allInCost": 25.98,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -52196,7 +52196,7 @@
        "quantitySold": 0,
        "hammer": 23.12,
        "allInCost": 25.03,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -52748,7 +52748,7 @@
        "quantitySold": 0,
        "hammer": 130.0,
        "allInCost": 140.73,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -52932,7 +52932,7 @@
        "quantitySold": 0,
        "hammer": 78.0,
        "allInCost": 84.44,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -52955,7 +52955,7 @@
        "quantitySold": 0,
        "hammer": 35.77,
        "allInCost": 38.73,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -53024,7 +53024,7 @@
        "quantitySold": 0,
        "hammer": 27.77,
        "allInCost": 30.07,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -53047,7 +53047,7 @@
        "quantitySold": 0,
        "hammer": 13.77,
        "allInCost": 14.9,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -53162,7 +53162,7 @@
        "quantitySold": 0,
        "hammer": 49.26,
        "allInCost": 53.32,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -55255,7 +55255,7 @@
        "quantitySold": 0,
        "hammer": 14.41,
        "allInCost": 15.59,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -55393,7 +55393,7 @@
        "quantitySold": 0,
        "hammer": 9.3,
        "allInCost": 10.06,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -55945,7 +55945,7 @@
        "quantitySold": 0,
        "hammer": 13.89,
        "allInCost": 15.04,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -55968,7 +55968,7 @@
        "quantitySold": 0,
        "hammer": 19.77,
        "allInCost": 21.41,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -55991,7 +55991,7 @@
        "quantitySold": 0,
        "hammer": 11.0,
        "allInCost": 11.91,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -56014,7 +56014,7 @@
        "quantitySold": 0,
        "hammer": 10.0,
        "allInCost": 10.83,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -56037,7 +56037,7 @@
        "quantitySold": 0,
        "hammer": 10.0,
        "allInCost": 10.83,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -56060,7 +56060,7 @@
        "quantitySold": 0,
        "hammer": 10.0,
        "allInCost": 10.83,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -56083,7 +56083,7 @@
        "quantitySold": 0,
        "hammer": 16.3,
        "allInCost": 17.64,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -56106,7 +56106,7 @@
        "quantitySold": 0,
        "hammer": 11.04,
        "allInCost": 11.96,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -56129,7 +56129,7 @@
        "quantitySold": 0,
        "hammer": 11.1,
        "allInCost": 12.02,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -56152,7 +56152,7 @@
        "quantitySold": 0,
        "hammer": 18.77,
        "allInCost": 20.33,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -56175,7 +56175,7 @@
        "quantitySold": 0,
        "hammer": 30.0,
        "allInCost": 32.48,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -56221,7 +56221,7 @@
        "quantitySold": 0,
        "hammer": 34.0,
        "allInCost": 36.81,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -56267,7 +56267,7 @@
        "quantitySold": 0,
        "hammer": 8.0,
        "allInCost": 8.66,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -56428,7 +56428,7 @@
        "quantitySold": 0,
        "hammer": 23.36,
        "allInCost": 25.28,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -56543,7 +56543,7 @@
        "quantitySold": 0,
        "hammer": 21.77,
        "allInCost": 23.57,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -56658,7 +56658,7 @@
        "quantitySold": 0,
        "hammer": 42.77,
        "allInCost": 46.31,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -56934,7 +56934,7 @@
        "quantitySold": 0,
        "hammer": 23.77,
        "allInCost": 25.74,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -57348,7 +57348,7 @@
        "quantitySold": 0,
        "hammer": 26.07,
        "allInCost": 28.22,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -57371,7 +57371,7 @@
        "quantitySold": 0,
        "hammer": 27.77,
        "allInCost": 30.06,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -57394,7 +57394,7 @@
        "quantitySold": 0,
        "hammer": 17.04,
        "allInCost": 18.45,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -57486,7 +57486,7 @@
        "quantitySold": 0,
        "hammer": 23.77,
        "allInCost": 25.74,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -57509,7 +57509,7 @@
        "quantitySold": 0,
        "hammer": 59.07,
        "allInCost": 63.94,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -57624,7 +57624,7 @@
        "quantitySold": 0,
        "hammer": 5.36,
        "allInCost": 5.8,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -57992,7 +57992,7 @@
        "quantitySold": 0,
        "hammer": 29.5,
        "allInCost": 31.95,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -58015,7 +58015,7 @@
        "quantitySold": 0,
        "hammer": 25.26,
        "allInCost": 27.34,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -58038,7 +58038,7 @@
        "quantitySold": 0,
        "hammer": 35.94,
        "allInCost": 38.91,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -58061,7 +58061,7 @@
        "quantitySold": 0,
        "hammer": 39.95,
        "allInCost": 43.25,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -58084,7 +58084,7 @@
        "quantitySold": 0,
        "hammer": 28.74,
        "allInCost": 31.12,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -58544,7 +58544,7 @@
        "quantitySold": 0,
        "hammer": 10.77,
        "allInCost": 11.67,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -58567,7 +58567,7 @@
        "quantitySold": 0,
        "hammer": 5.0,
        "allInCost": 5.41,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -58728,7 +58728,7 @@
        "quantitySold": 0,
        "hammer": 13.0,
        "allInCost": 14.08,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -59602,7 +59602,7 @@
        "quantitySold": 0,
        "hammer": 18.77,
        "allInCost": 20.33,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -59717,7 +59717,7 @@
        "quantitySold": 0,
        "hammer": 16.77,
        "allInCost": 18.16,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -59855,7 +59855,7 @@
        "quantitySold": 0,
        "hammer": 23.77,
        "allInCost": 25.74,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -59878,7 +59878,7 @@
        "quantitySold": 0,
        "hammer": 15.0,
        "allInCost": 16.25,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -59901,7 +59901,7 @@
        "quantitySold": 0,
        "hammer": 22.0,
        "allInCost": 23.83,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -59924,7 +59924,7 @@
        "quantitySold": 0,
        "hammer": 20.52,
        "allInCost": 22.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -59947,7 +59947,7 @@
        "quantitySold": 0,
        "hammer": 26.17,
        "allInCost": 28.32,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -59970,7 +59970,7 @@
        "quantitySold": 0,
        "hammer": 25.5,
        "allInCost": 27.59,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -59993,7 +59993,7 @@
        "quantitySold": 0,
        "hammer": 63.06,
        "allInCost": 68.28,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -60016,7 +60016,7 @@
        "quantitySold": 0,
        "hammer": 73.73,
        "allInCost": 79.81,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -60039,7 +60039,7 @@
        "quantitySold": 0,
        "hammer": 20.69,
        "allInCost": 22.39,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -60062,7 +60062,7 @@
        "quantitySold": 0,
        "hammer": 34.21,
        "allInCost": 37.03,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -60131,7 +60131,7 @@
        "quantitySold": 0,
        "hammer": 25.0,
        "allInCost": 27.06,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -60154,7 +60154,7 @@
        "quantitySold": 0,
        "hammer": 24.49,
        "allInCost": 26.5,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -60200,7 +60200,7 @@
        "quantitySold": 0,
        "hammer": 33.77,
        "allInCost": 36.56,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -60338,7 +60338,7 @@
        "quantitySold": 0,
        "hammer": 125.28,
        "allInCost": 135.61,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -61212,7 +61212,7 @@
        "quantitySold": 0,
        "hammer": 11.0,
        "allInCost": 11.91,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -61281,7 +61281,7 @@
        "quantitySold": 0,
        "hammer": 6.0,
        "allInCost": 6.5,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -61327,7 +61327,7 @@
        "quantitySold": 0,
        "hammer": 54.0,
        "allInCost": 58.46,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -61419,7 +61419,7 @@
        "quantitySold": 0,
        "hammer": 38.77,
        "allInCost": 41.98,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -61718,7 +61718,7 @@
        "quantitySold": 0,
        "hammer": 23.77,
        "allInCost": 25.74,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -61741,7 +61741,7 @@
        "quantitySold": 0,
        "hammer": 1.0,
        "allInCost": 1.08,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -62546,7 +62546,7 @@
        "quantitySold": 0,
        "hammer": 24.77,
        "allInCost": 26.82,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -62592,7 +62592,7 @@
        "quantitySold": 0,
        "hammer": 36.58,
        "allInCost": 39.6,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -62684,7 +62684,7 @@
        "quantitySold": 0,
        "hammer": 4.0,
        "allInCost": 4.33,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -62914,7 +62914,7 @@
        "quantitySold": 0,
        "hammer": 31.23,
        "allInCost": 33.8,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -63190,7 +63190,7 @@
        "quantitySold": 0,
        "hammer": 10.41,
        "allInCost": 11.26,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -63213,7 +63213,7 @@
        "quantitySold": 0,
        "hammer": 19.36,
        "allInCost": 20.95,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -63259,7 +63259,7 @@
        "quantitySold": 0,
        "hammer": 62.58,
        "allInCost": 67.75,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -63282,7 +63282,7 @@
        "quantitySold": 0,
        "hammer": 62.03,
        "allInCost": 67.15,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -63305,7 +63305,7 @@
        "quantitySold": 0,
        "hammer": 26.76,
        "allInCost": 28.98,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -63328,7 +63328,7 @@
        "quantitySold": 0,
        "hammer": 44.54,
        "allInCost": 48.22,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -63351,7 +63351,7 @@
        "quantitySold": 0,
        "hammer": 69.77,
        "allInCost": 75.53,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -63374,7 +63374,7 @@
        "quantitySold": 0,
        "hammer": 25.0,
        "allInCost": 27.06,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -63397,7 +63397,7 @@
        "quantitySold": 0,
        "hammer": 24.0,
        "allInCost": 25.98,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -63420,7 +63420,7 @@
        "quantitySold": 0,
        "hammer": 217.0,
        "allInCost": 234.9,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -63581,7 +63581,7 @@
        "quantitySold": 0,
        "hammer": 13.23,
        "allInCost": 14.32,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -64570,7 +64570,7 @@
        "quantitySold": 0,
        "hammer": 12.66,
        "allInCost": 13.71,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -64593,7 +64593,7 @@
        "quantitySold": 0,
        "hammer": 74.0,
        "allInCost": 80.11,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -64685,7 +64685,7 @@
        "quantitySold": 0,
        "hammer": 10.0,
        "allInCost": 10.83,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -65007,7 +65007,7 @@
        "quantitySold": 0,
        "hammer": 15.77,
        "allInCost": 17.08,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -65812,7 +65812,7 @@
        "quantitySold": 0,
        "hammer": 112.87,
        "allInCost": 122.19,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -65835,7 +65835,7 @@
        "quantitySold": 0,
        "hammer": 109.0,
        "allInCost": 117.99,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -65858,7 +65858,7 @@
        "quantitySold": 0,
        "hammer": 103.29,
        "allInCost": 111.81,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -65881,7 +65881,7 @@
        "quantitySold": 0,
        "hammer": 109.01,
        "allInCost": 118.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -65927,7 +65927,7 @@
        "quantitySold": 0,
        "hammer": 42.0,
        "allInCost": 45.47,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -65950,7 +65950,7 @@
        "quantitySold": 0,
        "hammer": 40.0,
        "allInCost": 43.3,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -65996,7 +65996,7 @@
        "quantitySold": 0,
        "hammer": 94.77,
        "allInCost": 102.6,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -66134,7 +66134,7 @@
        "quantitySold": 0,
        "hammer": 97.0,
        "allInCost": 105.0,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -66157,7 +66157,7 @@
        "quantitySold": 0,
        "hammer": 84.98,
        "allInCost": 91.99,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -66709,7 +66709,7 @@
        "quantitySold": 0,
        "hammer": 11.41,
        "allInCost": 12.35,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -66755,7 +66755,7 @@
        "quantitySold": 0,
        "hammer": 15.0,
        "allInCost": 16.24,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -66893,7 +66893,7 @@
        "quantitySold": 0,
        "hammer": 31.0,
        "allInCost": 33.56,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -67376,7 +67376,7 @@
        "quantitySold": 0,
        "hammer": 96.0,
        "allInCost": 103.92,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -67468,7 +67468,7 @@
        "quantitySold": 0,
        "hammer": 16.41,
        "allInCost": 17.76,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -67491,7 +67491,7 @@
        "quantitySold": 0,
        "hammer": 9.36,
        "allInCost": 10.13,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -68871,7 +68871,7 @@
        "quantitySold": 0,
        "hammer": 115.0,
        "allInCost": 124.49,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -69032,7 +69032,7 @@
        "quantitySold": 0,
        "hammer": 18.77,
        "allInCost": 20.33,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -69101,7 +69101,7 @@
        "quantitySold": 0,
        "hammer": 4.48,
        "allInCost": 4.84,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -69124,7 +69124,7 @@
        "quantitySold": 0,
        "hammer": 4.44,
        "allInCost": 4.8,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -69469,7 +69469,7 @@
        "quantitySold": 0,
        "hammer": 21.0,
        "allInCost": 22.73,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -69492,7 +69492,7 @@
        "quantitySold": 0,
        "hammer": 10.0,
        "allInCost": 10.83,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -69584,7 +69584,7 @@
        "quantitySold": 0,
        "hammer": 46.77,
        "allInCost": 50.64,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -69607,7 +69607,7 @@
        "quantitySold": 0,
        "hammer": 18.0,
        "allInCost": 19.49,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -69929,7 +69929,7 @@
        "quantitySold": 0,
        "hammer": 41.45,
        "allInCost": 44.86,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -69975,7 +69975,7 @@
        "quantitySold": 0,
        "hammer": 83.0,
        "allInCost": 89.85,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -70205,7 +70205,7 @@
        "quantitySold": 0,
        "hammer": 20.0,
        "allInCost": 21.65,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -71056,7 +71056,7 @@
        "quantitySold": 0,
        "hammer": 45.0,
        "allInCost": 48.71,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -71148,7 +71148,7 @@
        "quantitySold": 0,
        "hammer": 30.35,
        "allInCost": 32.85,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -71309,7 +71309,7 @@
        "quantitySold": 0,
        "hammer": 86.0,
        "allInCost": 93.1,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -71332,7 +71332,7 @@
        "quantitySold": 0,
        "hammer": 8.0,
        "allInCost": 8.66,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -71516,7 +71516,7 @@
        "quantitySold": 0,
        "hammer": 34.06,
        "allInCost": 36.87,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -72712,7 +72712,7 @@
        "quantitySold": 0,
        "hammer": 93.35,
        "allInCost": 101.05,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -72735,7 +72735,7 @@
        "quantitySold": 0,
        "hammer": 75.0,
        "allInCost": 81.19,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -72758,7 +72758,7 @@
        "quantitySold": 0,
        "hammer": 14.0,
        "allInCost": 15.16,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -72781,7 +72781,7 @@
        "quantitySold": 0,
        "hammer": 16.0,
        "allInCost": 17.32,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -72804,7 +72804,7 @@
        "quantitySold": 0,
        "hammer": 82.37,
        "allInCost": 89.17,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -72827,7 +72827,7 @@
        "quantitySold": 0,
        "hammer": 17.35,
        "allInCost": 18.77,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -72850,7 +72850,7 @@
        "quantitySold": 0,
        "hammer": 2.0,
        "allInCost": 2.17,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -73678,7 +73678,7 @@
        "quantitySold": 0,
        "hammer": 33.35,
        "allInCost": 36.09,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -73862,7 +73862,7 @@
        "quantitySold": 0,
        "hammer": 18.0,
        "allInCost": 19.49,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -74322,7 +74322,7 @@
        "quantitySold": 0,
        "hammer": 58.35,
        "allInCost": 63.16,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -74345,7 +74345,7 @@
        "quantitySold": 0,
        "hammer": 40.0,
        "allInCost": 43.3,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -74368,7 +74368,7 @@
        "quantitySold": 0,
        "hammer": 63.0,
        "allInCost": 68.2,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -74414,7 +74414,7 @@
        "quantitySold": 0,
        "hammer": 44.0,
        "allInCost": 47.63,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -74483,7 +74483,7 @@
        "quantitySold": 0,
        "hammer": 13.31,
        "allInCost": 14.41,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -75380,7 +75380,7 @@
        "quantitySold": 0,
        "hammer": 54.35,
        "allInCost": 58.83,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -75403,7 +75403,7 @@
        "quantitySold": 0,
        "hammer": 42.0,
        "allInCost": 45.47,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -75426,7 +75426,7 @@
        "quantitySold": 0,
        "hammer": 34.0,
        "allInCost": 36.81,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -75449,7 +75449,7 @@
        "quantitySold": 0,
        "hammer": 26.0,
        "allInCost": 28.15,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -75495,7 +75495,7 @@
        "quantitySold": 0,
        "hammer": 28.35,
        "allInCost": 30.68,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -76369,7 +76369,7 @@
        "quantitySold": 0,
        "hammer": 128.35,
        "allInCost": 138.93,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -76438,7 +76438,7 @@
        "quantitySold": 0,
        "hammer": 100.0,
        "allInCost": 108.25,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -77726,7 +77726,7 @@
        "quantitySold": 0,
        "hammer": 13.35,
        "allInCost": 14.44,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -77841,7 +77841,7 @@
        "quantitySold": 0,
        "hammer": 14.0,
        "allInCost": 15.16,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -78140,7 +78140,7 @@
        "quantitySold": 0,
        "hammer": 11.35,
        "allInCost": 12.28,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -78163,7 +78163,7 @@
        "quantitySold": 0,
        "hammer": 3.0,
        "allInCost": 3.25,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -78186,7 +78186,7 @@
        "quantitySold": 0,
        "hammer": 3.0,
        "allInCost": 3.25,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -78416,7 +78416,7 @@
        "quantitySold": 0,
        "hammer": 23.0,
        "allInCost": 24.9,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -78485,7 +78485,7 @@
        "quantitySold": 0,
        "hammer": 45.0,
        "allInCost": 48.71,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -78761,7 +78761,7 @@
        "quantitySold": 0,
        "hammer": 28.18,
        "allInCost": 30.51,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -80371,7 +80371,7 @@
        "quantitySold": 0,
        "hammer": 13.92,
        "allInCost": 15.08,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -80394,7 +80394,7 @@
        "quantitySold": 0,
        "hammer": 36.0,
        "allInCost": 38.97,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -80601,7 +80601,7 @@
        "quantitySold": 0,
        "hammer": 30.0,
        "allInCost": 32.48,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -80969,7 +80969,7 @@
        "quantitySold": 0,
        "hammer": 11.0,
        "allInCost": 11.91,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -81130,7 +81130,7 @@
        "quantitySold": 0,
        "hammer": 24.13,
        "allInCost": 26.12,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -81222,7 +81222,7 @@
        "quantitySold": 0,
        "hammer": 22.44,
        "allInCost": 24.28,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -81268,7 +81268,7 @@
        "quantitySold": 0,
        "hammer": 55.0,
        "allInCost": 59.54,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -81291,7 +81291,7 @@
        "quantitySold": 0,
        "hammer": 22.0,
        "allInCost": 23.82,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -81360,7 +81360,7 @@
        "quantitySold": 0,
        "hammer": 46.0,
        "allInCost": 49.8,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -81475,7 +81475,7 @@
        "quantitySold": 0,
        "hammer": 132.77,
        "allInCost": 143.73,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -81843,7 +81843,7 @@
        "quantitySold": 0,
        "hammer": 25.35,
        "allInCost": 27.43,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -82694,7 +82694,7 @@
        "quantitySold": 0,
        "hammer": 3.49,
        "allInCost": 3.77,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -82970,7 +82970,7 @@
        "quantitySold": 0,
        "hammer": 57.0,
        "allInCost": 61.7,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -83108,7 +83108,7 @@
        "quantitySold": 0,
        "hammer": 3.13,
        "allInCost": 3.38,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -83177,7 +83177,7 @@
        "quantitySold": 0,
        "hammer": 1.0,
        "allInCost": 1.08,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -83223,7 +83223,7 @@
        "quantitySold": 0,
        "hammer": 1.0,
        "allInCost": 1.08,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -83683,7 +83683,7 @@
        "quantitySold": 0,
        "hammer": 51.0,
        "allInCost": 55.21,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -84810,7 +84810,7 @@
        "quantitySold": 0,
        "hammer": 14.0,
        "allInCost": 15.16,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -85017,7 +85017,7 @@
        "quantitySold": 0,
        "hammer": 38.0,
        "allInCost": 41.14,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -85086,7 +85086,7 @@
        "quantitySold": 0,
        "hammer": 101.0,
        "allInCost": 109.33,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -85109,7 +85109,7 @@
        "quantitySold": 0,
        "hammer": 47.0,
        "allInCost": 50.88,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -85454,7 +85454,7 @@
        "quantitySold": 0,
        "hammer": 3.64,
        "allInCost": 3.95,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -85868,7 +85868,7 @@
        "quantitySold": 0,
        "hammer": 45.2,
        "allInCost": 48.92,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -85891,7 +85891,7 @@
        "quantitySold": 0,
        "hammer": 32.02,
        "allInCost": 34.67,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -85914,7 +85914,7 @@
        "quantitySold": 0,
        "hammer": 27.13,
        "allInCost": 29.36,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -85983,7 +85983,7 @@
        "quantitySold": 0,
        "hammer": 48.0,
        "allInCost": 51.96,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -86029,7 +86029,7 @@
        "quantitySold": 0,
        "hammer": 31.0,
        "allInCost": 33.56,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -86052,7 +86052,7 @@
        "quantitySold": 0,
        "hammer": 40.0,
        "allInCost": 43.3,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -86443,7 +86443,7 @@
        "quantitySold": 0,
        "hammer": 25.35,
        "allInCost": 27.43,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -86466,7 +86466,7 @@
        "quantitySold": 0,
        "hammer": 13.0,
        "allInCost": 14.07,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -86535,7 +86535,7 @@
        "quantitySold": 0,
        "hammer": 21.0,
        "allInCost": 22.73,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -87524,7 +87524,7 @@
        "quantitySold": 0,
        "hammer": 22.0,
        "allInCost": 23.82,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -87570,7 +87570,7 @@
        "quantitySold": 0,
        "hammer": 8.04,
        "allInCost": 8.71,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -87662,7 +87662,7 @@
        "quantitySold": 0,
        "hammer": 4.0,
        "allInCost": 4.33,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -88168,7 +88168,7 @@
        "quantitySold": 0,
        "hammer": 25.35,
        "allInCost": 27.43,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -88191,7 +88191,7 @@
        "quantitySold": 0,
        "hammer": 27.0,
        "allInCost": 29.23,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -88214,7 +88214,7 @@
        "quantitySold": 0,
        "hammer": 24.35,
        "allInCost": 26.35,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -88513,7 +88513,7 @@
        "quantitySold": 0,
        "hammer": 9.35,
        "allInCost": 10.11,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -88743,7 +88743,7 @@
        "quantitySold": 0,
        "hammer": 91.0,
        "allInCost": 98.51,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -88812,7 +88812,7 @@
        "quantitySold": 0,
        "hammer": 13.35,
        "allInCost": 14.44,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -88835,7 +88835,7 @@
        "quantitySold": 0,
        "hammer": 10.0,
        "allInCost": 10.83,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -88881,7 +88881,7 @@
        "quantitySold": 0,
        "hammer": 10.0,
        "allInCost": 10.83,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -89088,7 +89088,7 @@
        "quantitySold": 0,
        "hammer": 105.58,
        "allInCost": 114.3,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -89157,7 +89157,7 @@
        "quantitySold": 0,
        "hammer": 58.0,
        "allInCost": 62.79,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -89813,7 +89813,7 @@
        "quantitySold": 0,
        "hammer": 35.0,
        "allInCost": 43.57,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -90243,7 +90243,7 @@
        "quantitySold": 0,
        "hammer": 23.0,
        "allInCost": 28.63,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 1042,
@@ -90276,7 +90276,7 @@
        "quantitySold": 0,
        "hammer": 26.0,
        "allInCost": 32.37,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 1044,
@@ -90392,7 +90392,7 @@
        "quantitySold": 0,
        "hammer": 10.0,
        "allInCost": 12.45,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -90839,7 +90839,7 @@
        "quantitySold": 0,
        "hammer": 61.0,
        "allInCost": 75.94,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -91003,7 +91003,7 @@
        "quantitySold": 0,
        "hammer": 141.0,
        "allInCost": 175.53,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 1091,
@@ -91535,7 +91535,7 @@
        "quantitySold": 0,
        "hammer": 21.0,
        "allInCost": 26.14,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -91568,7 +91568,7 @@
        "quantitySold": 0,
        "hammer": 74.0,
        "allInCost": 92.12,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 1132,
@@ -92278,7 +92278,7 @@
        "quantitySold": 0,
        "hammer": 387.0,
        "allInCost": 445.05,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -92334,7 +92334,7 @@
        "quantitySold": 0,
        "hammer": 135.0,
        "allInCost": 155.25,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 947,
@@ -92433,7 +92433,7 @@
        "quantitySold": 0,
        "hammer": 90.0,
        "allInCost": 103.5,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -92827,7 +92827,7 @@
        "quantitySold": 0,
        "hammer": 70.0,
        "allInCost": 86.27,
-       "status": "in_stock"
+       "status": "disposed"
       }
      ]
     },
@@ -92860,7 +92860,7 @@
        "quantitySold": 0,
        "hammer": 65.0,
        "allInCost": 80.11,
-       "status": "in_stock"
+       "status": "disposed"
       },
       {
        "itemId": 984,
