@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T14:44:51+00:00",
+ "generated_at": "2026-12-04T14:44:28+00:00",
  "sales": [
   {
    "saleId": 343,
@@ -55,6 +55,25 @@
      "itemId": 5368,
      "description": "Heavy Duty Tow Rope Kit with Storage Bag \u2014 1 in x 16 ft braided rope, reinforced loop ends with protective sleeves",
      "quantity": 1
+    }
+   ]
+  },
+  {
+   "saleId": 344,
+   "platform": "ebay",
+   "platformLabel": "eBay",
+   "title": "XFITTING 1/2 in PEX-B x 3/8 in OD Compression Straight Stop Valves - 10-pack",
+   "soldDate": "2026-12-01",
+   "gross": 250.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": null,
+   "profit": null,
+   "allocations": [
+    {
+     "itemId": 6021,
+     "description": "XFITTING 1/2 in PEX-B x 3/8 in OD Compression Straight Stop Valves (Model 101389) - 10-pack",
+     "quantity": 10
     }
    ]
   },
