@@ -1,6 +1,25 @@
 {
- "generated_at": "2026-12-06T14:44:31+00:00",
+ "generated_at": "2026-12-07T14:44:21+00:00",
  "sales": [
+  {
+   "saleId": 345,
+   "platform": "facebook",
+   "platformLabel": "Facebook Marketplace",
+   "title": "Husky 19 in. Pro Tool Backpack - 41 Pockets, Waterproof Hard Base",
+   "soldDate": "2026-12-06",
+   "gross": 50.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": 31.58,
+   "profit": 18.42,
+   "allocations": [
+    {
+     "itemId": 38,
+     "description": "Husky 19\" pro tool backpack $24.00/$25.00/$26.74/$25.74",
+     "quantity": 1
+    }
+   ]
+  },
   {
    "saleId": 343,
    "platform": "facebook",
