@@ -1,10 +1,486 @@
 {
- "generated_at": "2026-12-06T14:44:32+00:00",
+ "generated_at": "2026-12-07T14:44:21+00:00",
  "sites": [
   {
    "site": "auctionhub",
    "siteLabel": "Auction HUB",
    "invoices": [
+    {
+     "invoiceId": 4139,
+     "invoiceRef": "1175-3730-1",
+     "purchaseDate": "2026-12-04",
+     "auctionName": "STATEWIDE AUCTIONEERS (Auction 1175)",
+     "seller": null,
+     "subtotal": 238.39,
+     "premium": 35.74,
+     "tax": 22.62,
+     "total": 296.75,
+     "items": [
+      {
+       "itemId": 6023,
+       "lotNumber": "5",
+       "description": "DeWalt DCF860QQ1 20V MAX XR 1/4 in 3-Speed High Torque Impact Driver Kit (4Ah battery, charger, bag)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 100.88,
+       "allInCost": 125.58,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6024,
+       "lotNumber": "56",
+       "description": "Monterey metal body ball point pens - black & blue ink - 4 count box",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.25,
+       "allInCost": 1.55,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6025,
+       "lotNumber": "56",
+       "description": "Monterey metal body ball point pens - black & blue ink - 4 count box",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.25,
+       "allInCost": 1.55,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6026,
+       "lotNumber": "56",
+       "description": "Monterey metal body ball point pens - black & blue ink - 4 count box",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.25,
+       "allInCost": 1.57,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6027,
+       "lotNumber": "70",
+       "description": "Pentel WOW medium multicolor ballpoint pens - 9 count",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6028,
+       "lotNumber": "70",
+       "description": "Pentel WOW medium multicolor ballpoint pens - 9 count",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6029,
+       "lotNumber": "71",
+       "description": "Pentel WOW medium multicolor ballpoint pens - 9 count",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6030,
+       "lotNumber": "71",
+       "description": "Pentel WOW medium multicolor ballpoint pens - 9 count",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6031,
+       "lotNumber": "71",
+       "description": "Pentel WOW medium multicolor ballpoint pens - 9 count",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.26,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6032,
+       "lotNumber": "589",
+       "description": "Charlotte SCH 40 1/2 in x 3/4 in male adapter reducer - box of 50 pcs",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6033,
+       "lotNumber": "590",
+       "description": "Charlotte SCH 40 1/2 in x 3/4 in male adapter reducer - box of 50 pcs",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6034,
+       "lotNumber": "725",
+       "description": "11 LED rechargeable headlamp, waterproof, super bright indoor/outdoor",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 6.51,
+       "allInCost": 8.11,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6035,
+       "lotNumber": "810",
+       "description": "Klutch 6 piece precision screwdriver set",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 7.5,
+       "allInCost": 9.33,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6036,
+       "lotNumber": "812",
+       "description": "Klutch 12 piece Ribe bit socket set (Item #43544)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 3.25,
+       "allInCost": 4.05,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6037,
+       "lotNumber": "815",
+       "description": "Klutch 16 piece garage rail starter kit",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 42.0,
+       "allInCost": 52.28,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6038,
+       "lotNumber": "820",
+       "description": "Klutch dual drive ratchet - 1/4 in & 3/8 in drives",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 13.75,
+       "allInCost": 17.11,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6039,
+       "lotNumber": "824",
+       "description": "Klutch 1/2 in drive 16 pc SAE socket set",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 7.5,
+       "allInCost": 9.33,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6040,
+       "lotNumber": "825",
+       "description": "Klutch 4 in gearless micro ratchet",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 2.25,
+       "allInCost": 2.81,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6041,
+       "lotNumber": "828",
+       "description": "Klutch 6 pc SAE hex bit socket set",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 3.25,
+       "allInCost": 4.05,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6042,
+       "lotNumber": "834",
+       "description": "4 in rubber casters - 4 pack",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 10.75,
+       "allInCost": 13.38,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6043,
+       "lotNumber": "846",
+       "description": "Klutch 3 pc socket adapter set",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 3.5,
+       "allInCost": 4.35,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6044,
+       "lotNumber": "850",
+       "description": "Klutch 4-1/2 in zirconia flap disc with hub - Type 29",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.5,
+       "allInCost": 1.86,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6045,
+       "lotNumber": "851",
+       "description": "Klutch 4-1/2 in zirconia flap disc with hub - Type 29",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.5,
+       "allInCost": 1.87,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6046,
+       "lotNumber": "851",
+       "description": "Klutch 4-1/2 in zirconia flap disc with hub - Type 29",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.5,
+       "allInCost": 1.87,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6047,
+       "lotNumber": "852",
+       "description": "7 pc drill attachment bits",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 3.5,
+       "allInCost": 4.36,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6048,
+       "lotNumber": "852",
+       "description": "7 pc drill attachment bits",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 3.5,
+       "allInCost": 4.36,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6049,
+       "lotNumber": "873",
+       "description": "Farpoint Versa Beam slim flex garage & ceiling light - 5000 lumens",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 5.5,
+       "allInCost": 6.84,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6050,
+       "lotNumber": "874",
+       "description": "Ironton 4 pack polyurethane casters",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 6.5,
+       "allInCost": 8.1,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6051,
+       "lotNumber": "914",
+       "description": "Klutch 8 pc SAE wobble hex bit set",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 3.0,
+       "allInCost": 3.74,
+       "status": "in_stock"
+      }
+     ]
+    },
+    {
+     "invoiceId": 4140,
+     "invoiceRef": "26nov2n-3730-1",
+     "purchaseDate": "2026-11-28",
+     "auctionName": "BEST-A / BIGGEST FURNITURE AUCTION OF THE YEAR (Auction 26nov2n)",
+     "seller": null,
+     "subtotal": 113.0,
+     "premium": 16.95,
+     "tax": 10.65,
+     "total": 140.6,
+     "items": [
+      {
+       "itemId": 6052,
+       "lotNumber": "505",
+       "description": "RIDGID 18V SubCompact Brushless 1/2 in. Drill/Driver with Charger",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 60.0,
+       "allInCost": 74.69,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6053,
+       "lotNumber": "599",
+       "description": "Corrugated Stainless Steel Flexible Water Heater Connector Hose (24-Inch)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 5.0,
+       "allInCost": 6.22,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6054,
+       "lotNumber": "600",
+       "description": "3/4 in. Push-to-Connect x 3/4 in. FIP Corrugated Stainless Steel Flexible Water Heater Connector",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 5.0,
+       "allInCost": 6.22,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6055,
+       "lotNumber": "635",
+       "description": "RYOBI A972502 25-Piece Black Oxide Hex Shank Drill Bit Set",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 4.0,
+       "allInCost": 4.98,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6056,
+       "lotNumber": "639",
+       "description": "RYOBI A972502 25-Piece Black Oxide Hex Shank Drill Bit Set",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 5.0,
+       "allInCost": 6.22,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6057,
+       "lotNumber": "734",
+       "description": "Ryobi AR2041 11-Piece Wood Drilling Kit (Case Pack)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 3.0,
+       "allInCost": 3.74,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6058,
+       "lotNumber": "777",
+       "description": "RYOBI Pressure Washer Foam Blaster (Model RY31F04)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 6.0,
+       "allInCost": 7.47,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6059,
+       "lotNumber": "778",
+       "description": "RYOBI Pressure Washer Foam Blaster (Model RY31F04)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 8.0,
+       "allInCost": 9.96,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6060,
+       "lotNumber": "818",
+       "description": "Ryobi AR2041 11-Piece Wood Drilling Drill Bit Set",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 3.0,
+       "allInCost": 3.74,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6061,
+       "lotNumber": "834",
+       "description": "Ryobi AR2041 11-Piece Wood Drilling Drill Bit Set",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 2.0,
+       "allInCost": 2.48,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6062,
+       "lotNumber": "835",
+       "description": "Ryobi AR2041 11-Piece Wood Drilling Drill Bit Set",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 2.0,
+       "allInCost": 2.48,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6063,
+       "lotNumber": "842",
+       "description": "Ryobi AR2041 11-Piece Wood Drilling Drill Bit Set",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 2.0,
+       "allInCost": 2.48,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6064,
+       "lotNumber": "905",
+       "description": "Ryobi AR2041 11-Piece Wood Drilling Drill Bit Set",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 2.0,
+       "allInCost": 2.48,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6065,
+       "lotNumber": "906",
+       "description": "Ryobi AR2041 11-Piece Wood Drilling Drill Bit Set",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 2.0,
+       "allInCost": 2.48,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6066,
+       "lotNumber": "907",
+       "description": "Ryobi AR2041 11-Piece Wood Drilling Drill Bit Set",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 2.0,
+       "allInCost": 2.48,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6067,
+       "lotNumber": "908",
+       "description": "Ryobi AR2041 11-Piece Wood Drilling Drill Bit Set",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 2.0,
+       "allInCost": 2.48,
+       "status": "disposed"
+      }
+     ]
+    },
     {
      "invoiceId": 4136,
      "invoiceRef": "1158-3730-1",
@@ -2317,7 +2793,7 @@
        "lotNumber": "74/114/115/116",
        "description": "Husky 19\" pro tool backpack $24.00/$25.00/$26.74/$25.74",
        "quantity": 4,
-       "quantitySold": 2,
+       "quantitySold": 3,
        "hammer": 101.48,
        "allInCost": 126.33,
        "status": "in_stock"
@@ -13299,9 +13775,9 @@
      ]
     }
    ],
-   "invoiceCount": 171,
-   "itemCount": 1107,
-   "totalSpent": 55369.97
+   "invoiceCount": 173,
+   "itemCount": 1152,
+   "totalSpent": 55807.32
   },
   {
    "site": "whatnot",
