@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T14:44:21+00:00",
+ "generated_at": "2026-12-08T14:44:45+00:00",
  "sites": [
   {
    "site": "auctionhub",
@@ -477,7 +477,1045 @@
        "quantitySold": 0,
        "hammer": 2.0,
        "allInCost": 2.48,
+       "status": "in_stock"
+      }
+     ]
+    },
+    {
+     "invoiceId": 4146,
+     "invoiceRef": "1177-3730-1",
+     "purchaseDate": "2026-11-26",
+     "auctionName": "ASSET RECOVERY AND GARLAND HOME CENTER (Auction 1177)",
+     "seller": null,
+     "subtotal": 640.25,
+     "premium": 96.03,
+     "tax": 60.73,
+     "total": 797.01,
+     "items": [
+      {
+       "itemId": 5979,
+       "lotNumber": "502",
+       "description": "Ryobi pressure washer quick-connect upgrade kit, 7-pc (RY31QCK01) $19.00",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 9.0,
+       "allInCost": 11.2,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 5991,
+       "lotNumber": "1007",
+       "description": "DeWalt FLEXVOLT 9Ah Battery with Charger Kit (DCB609) \u2014 kit 1 of 2, TO SELL",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 127.0,
+       "allInCost": 158.1,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 5992,
+       "lotNumber": "1008",
+       "description": "DeWalt FLEXVOLT 9Ah Battery with Charger Kit (DCB609) \u2014 kit 2 of 2, KEEPER",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 127.0,
+       "allInCost": 158.1,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6141,
+       "lotNumber": "16",
+       "description": "RYOBI 40V Lithium-Ion 6.0 Ah High Capacity Battery",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 50.0,
+       "allInCost": 62.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6142,
+       "lotNumber": "414",
+       "description": "Maintenance Warehouse (HDS) 1-1/2 in x 1-1/2 in Flexible No-Hub Pipe Coupling",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 5.5,
+       "allInCost": 6.84,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6143,
+       "lotNumber": "446",
+       "description": "Orbit Easy-Set Logic Indoor/Outdoor Irrigation Controller",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 7.5,
+       "allInCost": 9.33,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6144,
+       "lotNumber": "451",
+       "description": "RYOBI 40V Lithium 6.0 Ah Battery with RYOBI 40V Charger",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 50.0,
+       "allInCost": 62.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6145,
+       "lotNumber": "574",
+       "description": "Orbit Heavy Duty 3/4 in Anti-Siphon Sprinkler Valve (57623)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 2.75,
+       "allInCost": 3.42,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6146,
+       "lotNumber": "575",
+       "description": "Hunter PGV-ASV 3/4 in Professional Grade Anti-Siphon Irrigation Control Valve",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 2.5,
+       "allInCost": 3.12,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6147,
+       "lotNumber": "583",
+       "description": "Milwaukee 25 ft Tape Measure",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 5.0,
+       "allInCost": 6.22,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6148,
+       "lotNumber": "585",
+       "description": "Milwaukee Tap Collet (49-57-5001)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 7.0,
+       "allInCost": 8.72,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6149,
+       "lotNumber": "588",
+       "description": "Milwaukee 30 ft Tape Measure",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 4.75,
+       "allInCost": 5.91,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6150,
+       "lotNumber": "628",
+       "description": "RYOBI 40V Lithium Battery Pack with RYOBI 40V Charger",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 45.0,
+       "allInCost": 56.02,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6151,
+       "lotNumber": "629",
+       "description": "RYOBI 40V Lithium Battery Pack with RYOBI 40V Charger",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 45.0,
+       "allInCost": 56.02,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6152,
+       "lotNumber": "630",
+       "description": "RYOBI 40V Lithium 4Ah Battery Pack with RYOBI 40V Charger",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 45.0,
+       "allInCost": 56.02,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6153,
+       "lotNumber": "635",
+       "description": "RYOBI 40V Lithium Battery Pack with RYOBI 40V Charger",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 33.25,
+       "allInCost": 41.39,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6154,
+       "lotNumber": "644",
+       "description": "RYOBI 40V Lithium 4Ah Battery with RYOBI 40V Charger",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 42.0,
+       "allInCost": 52.28,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6155,
+       "lotNumber": "912",
+       "description": "Commercial Electric 30 in 3-Speed High-Velocity Pedestal Fan",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 32.0,
+       "allInCost": 39.84,
+       "status": "in_stock"
+      }
+     ]
+    },
+    {
+     "invoiceId": 4145,
+     "invoiceRef": "1172-3730-1",
+     "purchaseDate": "2026-11-20",
+     "auctionName": "THOMS TRADING POST (Auction 1172)",
+     "seller": null,
+     "subtotal": 235.05,
+     "premium": 35.26,
+     "tax": 22.29,
+     "total": 292.6,
+     "items": [
+      {
+       "itemId": 5993,
+       "lotNumber": "295",
+       "description": "Craftsman V20 6 in. Pruning Chainsaw Kit CMCCS320 (with charger + 5.0Ah battery)",
+       "quantity": 1,
+       "quantitySold": 1,
+       "hammer": 35.0,
+       "allInCost": 43.57,
+       "status": "sold"
+      },
+      {
+       "itemId": 6136,
+       "lotNumber": "237",
+       "description": "Kobalt 2-Pack 24-Volt Max 4-Amp-Hour Lithium-Ion Battery and Charger Kit (1102357)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 21.0,
+       "allInCost": 26.14,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6137,
+       "lotNumber": "288",
+       "description": "Kobalt 24-Volt Max Lithium-Ion Battery Starter Kit (2-Pack 4.0 Ah Batteries and Charger)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 17.25,
+       "allInCost": 21.47,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6138,
+       "lotNumber": "382",
+       "description": "Kobalt 24-Volt Max Brushless 6-1/2 in Cordless Circular Saw",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 23.25,
+       "allInCost": 28.95,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6139,
+       "lotNumber": "388",
+       "description": "Kobalt Gen4 40-Volt 10 in Cordless Electric Pole Saw (Battery and Charger Included)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 48.0,
+       "allInCost": 59.75,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6140,
+       "lotNumber": "393",
+       "description": "Kobalt 10 in 15-Amp Portable Jobsite Table Saw with Gravity Rise Stand (TS10601)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 90.55,
+       "allInCost": 112.72,
+       "status": "in_stock"
+      }
+     ]
+    },
+    {
+     "invoiceId": 4144,
+     "invoiceRef": "1170-3730-1",
+     "purchaseDate": "2026-11-16",
+     "auctionName": "AUCTION HOUSE (Auction 1170)",
+     "seller": null,
+     "subtotal": 49.25,
+     "premium": 7.39,
+     "tax": 4.68,
+     "total": 61.32,
+     "items": [
+      {
+       "itemId": 6130,
+       "lotNumber": "176",
+       "description": "Steel Corner Braces, L-Shaped Mending Plates",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 4.0,
+       "allInCost": 4.98,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6131,
+       "lotNumber": "188",
+       "description": "Husky Precision Pick and Hook Set (5-Piece)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 3.25,
+       "allInCost": 4.05,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6132,
+       "lotNumber": "272",
+       "description": "Husky Connect Rolling Tool Box",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 19.0,
+       "allInCost": 23.66,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6133,
+       "lotNumber": "273",
+       "description": "Husky 20 Gallon Professional-Duty Storage Container (1004 784 796)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 9.0,
+       "allInCost": 11.2,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6134,
+       "lotNumber": "275",
+       "description": "Husky 5-Gallon Professional-Duty Water and Dust-Proof Storage Container",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 5.5,
+       "allInCost": 6.84,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6135,
+       "lotNumber": "276",
+       "description": "Husky 18-Inch Technician Tool Backpack",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 8.5,
+       "allInCost": 10.59,
+       "status": "in_stock"
+      }
+     ]
+    },
+    {
+     "invoiceId": 4143,
+     "invoiceRef": "1166-3730-1",
+     "purchaseDate": "2026-11-13",
+     "auctionName": "STATEWIDE AUCTIONEERS (Auction 1166)",
+     "seller": null,
+     "subtotal": 62.76,
+     "premium": 9.41,
+     "tax": 5.95,
+     "total": 78.12,
+     "items": [
+      {
+       "itemId": 6083,
+       "lotNumber": "59",
+       "description": "Rubbermaid 16 in x 16 in Commercial Microfiber Cloths - 24 Pack",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 4.26,
+       "allInCost": 5.3,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6084,
+       "lotNumber": "61",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.25,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6085,
+       "lotNumber": "61",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.25,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6086,
+       "lotNumber": "61",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.25,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6087,
+       "lotNumber": "61",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.25,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6088,
+       "lotNumber": "61",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6089,
+       "lotNumber": "61",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6090,
+       "lotNumber": "61",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6091,
+       "lotNumber": "61",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6092,
+       "lotNumber": "61",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6093,
+       "lotNumber": "61",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6094,
+       "lotNumber": "62",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.25,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6095,
+       "lotNumber": "62",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.25,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6096,
+       "lotNumber": "62",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.25,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6097,
+       "lotNumber": "62",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.25,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6098,
+       "lotNumber": "62",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6099,
+       "lotNumber": "62",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6100,
+       "lotNumber": "62",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6101,
+       "lotNumber": "62",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6102,
+       "lotNumber": "62",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6103,
+       "lotNumber": "62",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6104,
+       "lotNumber": "63",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.25,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6105,
+       "lotNumber": "63",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.25,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6106,
+       "lotNumber": "63",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.25,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6107,
+       "lotNumber": "63",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.25,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6108,
+       "lotNumber": "63",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6109,
+       "lotNumber": "63",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6110,
+       "lotNumber": "63",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6111,
+       "lotNumber": "63",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6112,
+       "lotNumber": "63",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6113,
+       "lotNumber": "63",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6114,
+       "lotNumber": "64",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.25,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6115,
+       "lotNumber": "64",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.25,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6116,
+       "lotNumber": "64",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.25,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6117,
+       "lotNumber": "64",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.25,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6118,
+       "lotNumber": "64",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6119,
+       "lotNumber": "64",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6120,
+       "lotNumber": "64",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6121,
+       "lotNumber": "64",
+       "description": "Iron Pipe 2 in Tee (70408)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6122,
+       "lotNumber": "84",
+       "description": "Bucket of Threaded Studs 2-1/8 in - over 100 pcs",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.5,
+       "allInCost": 1.86,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6123,
+       "lotNumber": "85",
+       "description": "Bucket of Threaded Studs 2-1/8 in - over 100 pcs",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.0,
+       "allInCost": 1.24,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6124,
+       "lotNumber": "181",
+       "description": "Gas Fitting 5/8 in Flare x 1/2 in Flare Swivel Connector (600739-I) - 10-Pack Bag",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 3.0,
+       "allInCost": 3.74,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6125,
+       "lotNumber": "182",
+       "description": "Gas Fitting 5/8 in Flare x 1/2 in Flare Swivel Connector (600739-I) - 10-Pack Bag",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 3.0,
+       "allInCost": 3.74,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6126,
+       "lotNumber": "183",
+       "description": "Gas Fitting 5/8 in Flare x 1/2 in Flare Swivel Connector (600739-I) - 10-Pack Bag",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 3.0,
+       "allInCost": 3.74,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6127,
+       "lotNumber": "184",
+       "description": "Gas Fitting 5/8 in Flare x 1/2 in Flare Swivel Connector (600739-I) - 10-Pack Bag",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 3.0,
+       "allInCost": 3.74,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6128,
+       "lotNumber": "185",
+       "description": "Gas Fitting 5/8 in Flare x 1/2 in Flare Swivel Connector (600739-I) - 10-Pack Bag",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 3.0,
+       "allInCost": 3.74,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6129,
+       "lotNumber": "186",
+       "description": "Gas Fitting 5/8 in Flare x 1/2 in Flare Swivel Connector (600739-I) - 10-Pack Bag",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 3.0,
+       "allInCost": 3.74,
+       "status": "in_stock"
+      }
+     ]
+    },
+    {
+     "invoiceId": 4142,
+     "invoiceRef": "1167-3730-1",
+     "purchaseDate": "2026-11-12",
+     "auctionName": "ASSET RECOVERY (Auction 1167)",
+     "seller": null,
+     "subtotal": 234.61,
+     "premium": 35.19,
+     "tax": 22.24,
+     "total": 292.04,
+     "items": [
+      {
+       "itemId": 5843,
+       "lotNumber": "631/633/639",
+       "description": "Loctite Polyseamseal Tub & Tile Adhesive Caulk, 5.5 oz squeeze tube - 3 boxes of 12",
+       "quantity": 36,
+       "quantitySold": 0,
+       "hammer": 30.36,
+       "allInCost": 37.8,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 5844,
+       "lotNumber": "1123",
+       "description": "Simpson Strong-Tie Retrofit Bolt 1/2 in x 8 in hot-dip galvanized, 2-pack (RFB#4X8HDGP2) - 6 packs",
+       "quantity": 6,
+       "quantitySold": 0,
+       "hammer": 9.5,
+       "allInCost": 11.82,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 5845,
+       "lotNumber": "760",
+       "description": "Maintenance Warehouse Flexible No-Hub Pipe Coupling 1-1/2 in x 1-1/2 in, box of 100 (GFF-1001)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 9.0,
+       "allInCost": 11.2,
        "status": "disposed"
+      },
+      {
+       "itemId": 6071,
+       "lotNumber": "87",
+       "description": "Milwaukee Selfeed Bit 2 in",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 11.5,
+       "allInCost": 14.31,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6072,
+       "lotNumber": "376",
+       "description": "HDX 27 Gallon Tough Tote Storage Bin with 3 Lids",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 4.25,
+       "allInCost": 5.29,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6073,
+       "lotNumber": "376",
+       "description": "HDX 27 Gallon Tough Tote Storage Bin with 3 Lids",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 4.25,
+       "allInCost": 5.29,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6074,
+       "lotNumber": "376",
+       "description": "HDX 27 Gallon Tough Tote Storage Bin with 3 Lids",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 4.25,
+       "allInCost": 5.29,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6075,
+       "lotNumber": "376",
+       "description": "HDX 27 Gallon Tough Tote Storage Bin with 3 Lids",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 4.25,
+       "allInCost": 5.29,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6076,
+       "lotNumber": "376",
+       "description": "HDX 27 Gallon Tough Tote Storage Bin with 3 Lids",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 4.25,
+       "allInCost": 5.29,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6077,
+       "lotNumber": "376",
+       "description": "HDX 27 Gallon Tough Tote Storage Bin with 3 Lids",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 4.25,
+       "allInCost": 5.29,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6078,
+       "lotNumber": "376",
+       "description": "HDX 27 Gallon Tough Tote Storage Bin with 3 Lids",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 4.25,
+       "allInCost": 5.29,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6079,
+       "lotNumber": "376",
+       "description": "HDX 27 Gallon Tough Tote Storage Bin with 3 Lids",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 4.25,
+       "allInCost": 5.29,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6080,
+       "lotNumber": "479",
+       "description": "Milwaukee REDLITHIUM USB Hard Hat Headlamp (2163-21)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 23.0,
+       "allInCost": 28.63,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6081,
+       "lotNumber": "821",
+       "description": "Husky Hydraulic Lifting Table Cart",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 97.0,
+       "allInCost": 120.75,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6082,
+       "lotNumber": "1320",
+       "description": "Husky 2-Ton Hydraulic Trolley Jack (HPL4136-VT)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 20.25,
+       "allInCost": 25.21,
+       "status": "in_stock"
+      }
+     ]
+    },
+    {
+     "invoiceId": 4141,
+     "invoiceRef": "1163-3730-1",
+     "purchaseDate": "2026-11-06",
+     "auctionName": "Bullseye Bargains Oak Cliff (Auction 1163)",
+     "seller": null,
+     "subtotal": 391.25,
+     "premium": 58.69,
+     "tax": 37.12,
+     "total": 487.06,
+     "items": [
+      {
+       "itemId": 5768,
+       "lotNumber": "7",
+       "description": "DeWalt DCN692 20V MAX XR Brushless 30-Degree Paper Collated Framing Nailer (Tool Only)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 172.0,
+       "allInCost": 214.12,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 5769,
+       "lotNumber": "3",
+       "description": "Ryobi 40V 1800-Watt Portable Battery Inverter Power Station RYi1802BT (Tool Only)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 202.0,
+       "allInCost": 251.46,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 5825,
+       "lotNumber": "56",
+       "description": "Johns Manville All Purpose Fasteners CRH14-JM, #14 x 14in, Box of 250",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 6.5,
+       "allInCost": 8.1,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 5826,
+       "lotNumber": "28",
+       "description": "Milwaukee HOLE DOZER 6in Bi-Metal Hole Saw 49-56-9056",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 10.75,
+       "allInCost": 13.38,
+       "status": "in_stock"
       }
      ]
     },
@@ -13775,9 +14813,9 @@
      ]
     }
    ],
-   "invoiceCount": 173,
-   "itemCount": 1152,
-   "totalSpent": 55807.32
+   "invoiceCount": 179,
+   "itemCount": 1248,
+   "totalSpent": 57815.47
   },
   {
    "site": "whatnot",
