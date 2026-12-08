@@ -1,6 +1,25 @@
 {
- "generated_at": "2026-12-07T14:44:21+00:00",
+ "generated_at": "2026-12-08T14:44:40+00:00",
  "sales": [
+  {
+   "saleId": 346,
+   "platform": "ebay",
+   "platformLabel": "eBay",
+   "title": "ProPlus 30-50 PSI Pressure Switch for Water Well Pump #522044 \u2014 New",
+   "soldDate": "2026-12-06",
+   "gross": 5.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": null,
+   "profit": null,
+   "allocations": [
+    {
+     "itemId": 6068,
+     "description": "ProPlus 522044 Pressure Switch 30-50 PSI",
+     "quantity": 1
+    }
+   ]
+  },
   {
    "saleId": 345,
    "platform": "facebook",
