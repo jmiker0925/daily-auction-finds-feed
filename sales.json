@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T14:44:40+00:00",
+ "generated_at": "2026-12-09T14:44:30+00:00",
  "sales": [
   {
    "saleId": 346,
@@ -154,6 +154,19 @@
    ]
   },
   {
+   "saleId": 367,
+   "platform": "ebay",
+   "platformLabel": "eBay",
+   "title": "RIDGID 1-1/8\" Wood Plunge Cut Oscillating Blades 6-Pack \u2014 eBay order 10-15495-07940; total per Seller Hub incl. shipping/tax",
+   "soldDate": "2026-11-29",
+   "gross": 16.05,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": 0.0,
+   "profit": 16.05,
+   "allocations": []
+  },
+  {
    "saleId": 338,
    "platform": "facebook",
    "platformLabel": "Facebook Marketplace",
@@ -287,6 +300,38 @@
    ]
   },
   {
+   "saleId": 368,
+   "platform": "ebay",
+   "platformLabel": "eBay",
+   "title": "Noritz Crossover Valve Kit - eBay order 21-15455-86119; total per Seller Hub incl. shipping/tax",
+   "soldDate": "2026-11-25",
+   "gross": 115.2,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": null,
+   "profit": null,
+   "allocations": [
+    {
+     "itemId": 6161,
+     "description": "Noritz Crossover Valve Kit CCS-V (99675077)",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "saleId": 366,
+   "platform": "ebay",
+   "platformLabel": "eBay",
+   "title": "RIDGID 1-1/8\" Wood Plunge Cut Oscillating Blades 6-Pack \u2014 eBay order 16-15464-87470; total per Seller Hub incl. shipping/tax",
+   "soldDate": "2026-11-25",
+   "gross": 15.8,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": 0.0,
+   "profit": 15.8,
+   "allocations": []
+  },
+  {
    "saleId": 328,
    "platform": "facebook",
    "platformLabel": "Facebook Marketplace",
@@ -301,6 +346,38 @@
     {
      "itemId": 4635,
      "description": "Black Canyon 14-piece Forstner bit set (Model T32-1058)",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "saleId": 365,
+   "platform": "ebay",
+   "platformLabel": "eBay",
+   "title": "Pro-Fit Quick Connect 1/2\" to 5/8\" Union Reducer \u2014 eBay order 12-15471-04023; total per Seller Hub incl. shipping/tax",
+   "soldDate": "2026-11-24",
+   "gross": 19.12,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": 0.0,
+   "profit": 19.12,
+   "allocations": []
+  },
+  {
+   "saleId": 364,
+   "platform": "ebay",
+   "platformLabel": "eBay",
+   "title": "ProPlus 30-50 PSI Pressure Switch for Water Well Pump #522044 \u2014 New \u2014 eBay order 27-15443-26565; total per Seller Hub incl. shipping/tax",
+   "soldDate": "2026-11-24",
+   "gross": 16.93,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": null,
+   "profit": null,
+   "allocations": [
+    {
+     "itemId": 6159,
+     "description": "ProPlus 522044 Pressure Switch 30-50 PSI",
      "quantity": 1
     }
    ]
@@ -361,6 +438,38 @@
      "quantity": 1
     }
    ]
+  },
+  {
+   "saleId": 363,
+   "platform": "ebay",
+   "platformLabel": "eBay",
+   "title": "Gardner Bender Copper Wire Crimp Connectors, Box of 1000 (qty 2 boxes) \u2014 eBay order 21-15430-37708; total per Seller Hub incl. shipping/tax; partially refunded",
+   "soldDate": "2026-11-19",
+   "gross": 83.51,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": 1.37,
+   "profit": 82.14,
+   "allocations": [
+    {
+     "itemId": 229,
+     "description": "crimp connectors 100\u00d7$0.55=$55.00",
+     "quantity": 2
+    }
+   ]
+  },
+  {
+   "saleId": 362,
+   "platform": "ebay",
+   "platformLabel": "eBay",
+   "title": "Viega AD-03 ProPress 1\" Press x 1\" MPT Zero-Lead Bronze Adapter \u2014 eBay order 08-15455-10544; total per Seller Hub incl. shipping/tax",
+   "soldDate": "2026-11-19",
+   "gross": 66.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": 0.0,
+   "profit": 66.0,
+   "allocations": []
   },
   {
    "saleId": 324,
@@ -430,6 +539,19 @@
    ]
   },
   {
+   "saleId": 361,
+   "platform": "ebay",
+   "platformLabel": "eBay",
+   "title": "Premier 3/4\" FIP Dual Check Valve Lead-Free (qty 4) \u2014 eBay order 09-15450-09763; total per Seller Hub incl. shipping/tax",
+   "soldDate": "2026-11-18",
+   "gross": 76.01,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": 0.0,
+   "profit": 76.01,
+   "allocations": []
+  },
+  {
    "saleId": 321,
    "platform": "facebook",
    "platformLabel": "Facebook Marketplace",
@@ -447,6 +569,19 @@
      "quantity": 1
     }
    ]
+  },
+  {
+   "saleId": 360,
+   "platform": "ebay",
+   "platformLabel": "eBay",
+   "title": "RIDGID 1-1/8\" Wood Plunge Cut Oscillating Blades 6-Pack \u2014 eBay order 03-15455-39662; total per Seller Hub incl. shipping/tax",
+   "soldDate": "2026-11-17",
+   "gross": 15.83,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": 0.0,
+   "profit": 15.83,
+   "allocations": []
   },
   {
    "saleId": 320,
@@ -561,6 +696,38 @@
      "quantity": 1
     }
    ]
+  },
+  {
+   "saleId": 359,
+   "platform": "ebay",
+   "platformLabel": "eBay",
+   "title": "Marshall Excelsior ME570 Gas Fill Check Adapter (qty 6) \u2014 eBay order 09-15420-44398; total per Seller Hub incl. shipping/tax",
+   "soldDate": "2026-11-11",
+   "gross": 102.55,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": null,
+   "profit": null,
+   "allocations": [
+    {
+     "itemId": 6158,
+     "description": "Marshall Excelsior ME570 Gas Fill Check Adapter",
+     "quantity": 6
+    }
+   ]
+  },
+  {
+   "saleId": 358,
+   "platform": "ebay",
+   "platformLabel": "eBay",
+   "title": "Premier 3/4\" FIP Dual Check Valve Lead-Free \u2014 eBay order 17-15404-71049; total per Seller Hub incl. shipping/tax",
+   "soldDate": "2026-11-11",
+   "gross": 29.72,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": 0.0,
+   "profit": 29.72,
+   "allocations": []
   },
   {
    "saleId": 314,
@@ -715,6 +882,25 @@
    ]
   },
   {
+   "saleId": 357,
+   "platform": "ebay",
+   "platformLabel": "eBay",
+   "title": "ProPlus 30-50 PSI Pressure Switch for Water Well Pump #522044 \u2014 New \u2014 eBay order 08-15367-25734; total per Seller Hub incl. shipping/tax",
+   "soldDate": "2026-10-30",
+   "gross": 13.9,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": null,
+   "profit": null,
+   "allocations": [
+    {
+     "itemId": 6157,
+     "description": "ProPlus 522044 Pressure Switch 30-50 PSI",
+     "quantity": 1
+    }
+   ]
+  },
+  {
    "saleId": 306,
    "platform": "facebook",
    "platformLabel": "Facebook Marketplace",
@@ -751,6 +937,19 @@
      "quantity": 1
     }
    ]
+  },
+  {
+   "saleId": 356,
+   "platform": "ebay",
+   "platformLabel": "eBay",
+   "title": "Marshall Excelsior 1/4\" Adjustable Propane Regulator 1-100 PSI Handwheel (qty 2) \u2014 eBay order 13-15343-82791; total per Seller Hub incl. shipping/tax",
+   "soldDate": "2026-10-26",
+   "gross": 93.83,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": 0.0,
+   "profit": 93.83,
+   "allocations": []
   },
   {
    "saleId": 303,
@@ -808,6 +1007,32 @@
      "quantity": 1
     }
    ]
+  },
+  {
+   "saleId": 355,
+   "platform": "ebay",
+   "platformLabel": "eBay",
+   "title": "Keystone KTEB-2C72-1-TP-WS Circline Ballast \u2014 eBay order 21-15323-32930; total per Seller Hub incl. shipping/tax",
+   "soldDate": "2026-10-25",
+   "gross": 19.27,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": 0.0,
+   "profit": 19.27,
+   "allocations": []
+  },
+  {
+   "saleId": 354,
+   "platform": "ebay",
+   "platformLabel": "eBay",
+   "title": "RIDGID 1-1/8\" Wood Plunge Cut Oscillating Blades 6-Pack \u2014 eBay order 16-15330-73047; total per Seller Hub incl. shipping/tax",
+   "soldDate": "2026-10-25",
+   "gross": 16.33,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": 0.0,
+   "profit": 16.33,
+   "allocations": []
   },
   {
    "saleId": 300,
@@ -1053,6 +1278,51 @@
      "itemId": 5223,
      "description": "TaskStar cordless leaf blower, 550 CFM / 150 MPH",
      "quantity": 1
+    }
+   ]
+  },
+  {
+   "saleId": 353,
+   "platform": "ebay",
+   "platformLabel": "eBay",
+   "title": "RIDGID 1-1/8\" Wood Plunge Cut Oscillating Blades 6-Pack \u2014 eBay order 19-15308-15072; total per Seller Hub incl. shipping/tax",
+   "soldDate": "2026-10-21",
+   "gross": 14.84,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": 0.0,
+   "profit": 14.84,
+   "allocations": []
+  },
+  {
+   "saleId": 352,
+   "platform": "ebay",
+   "platformLabel": "eBay",
+   "title": "American Standard Lowboy Toilet Flush Valve #3 #4 (47086-0700) \u2014 eBay order 06-15335-39590; total per Seller Hub incl. shipping/tax",
+   "soldDate": "2026-10-21",
+   "gross": 45.35,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": 0.0,
+   "profit": 45.35,
+   "allocations": []
+  },
+  {
+   "saleId": 351,
+   "platform": "ebay",
+   "platformLabel": "eBay",
+   "title": "Selkirk 4\" Storm Collar 4RV-SC 104810, 6-Pack \u2014 eBay order 23-15302-36623; total per Seller Hub incl. shipping/tax",
+   "soldDate": "2026-10-21",
+   "gross": 12.45,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": 0.0,
+   "profit": 12.45,
+   "allocations": [
+    {
+     "itemId": 4497,
+     "description": "Selkirk 4RV-SC Storm Collar 4in, Model 104810, galvanized (box of 6)",
+     "quantity": 6
     }
    ]
   },
@@ -1380,6 +1650,64 @@
      "quantity": 1
     }
    ]
+  },
+  {
+   "saleId": 350,
+   "platform": "ebay",
+   "platformLabel": "eBay",
+   "title": "Keystone KTEB-2C72-1-TP-WS Circline Ballast (qty 6) \u2014 eBay order 26-15227-16149; total per Seller Hub incl. shipping/tax",
+   "soldDate": "2026-10-05",
+   "gross": 67.9,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": 0.0,
+   "profit": 67.9,
+   "allocations": []
+  },
+  {
+   "saleId": 349,
+   "platform": "ebay",
+   "platformLabel": "eBay",
+   "title": "Marshall Excelsior Adjustable Propane Regulator with Gauge 0-100 PSI \u2014 eBay order 02-15266-68680; total per Seller Hub incl. shipping/tax; partially refunded",
+   "soldDate": "2026-10-04",
+   "gross": 32.28,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": 0.0,
+   "profit": 32.28,
+   "allocations": []
+  },
+  {
+   "saleId": 348,
+   "platform": "ebay",
+   "platformLabel": "eBay",
+   "title": "ProPlus 30-50 PSI Pressure Switch for Water Well Pump #522044 \u2014 New \u2014 eBay order 20-15228-37407; total per Seller Hub incl. shipping/tax",
+   "soldDate": "2026-10-03",
+   "gross": 14.97,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": null,
+   "profit": null,
+   "allocations": [
+    {
+     "itemId": 6156,
+     "description": "ProPlus 522044 Pressure Switch 30-50 PSI",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "saleId": 347,
+   "platform": "ebay",
+   "platformLabel": "eBay",
+   "title": "Premier 3/4\" FIP Dual Check Valve Lead-Free (qty 2) \u2014 eBay order 23-15222-82400; total per Seller Hub incl. shipping/tax",
+   "soldDate": "2026-10-03",
+   "gross": 43.06,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": 0.0,
+   "profit": 43.06,
+   "allocations": []
   },
   {
    "saleId": 271,
