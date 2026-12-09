@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T14:44:45+00:00",
+ "generated_at": "2026-12-09T14:44:30+00:00",
  "sites": [
   {
    "site": "auctionhub",
@@ -6157,7 +6157,7 @@
        "lotNumber": "1728",
        "description": "crimp connectors 100\u00d7$0.55=$55.00",
        "quantity": 100,
-       "quantitySold": 0,
+       "quantitySold": 2,
        "hammer": 55.0,
        "allInCost": 68.47,
        "status": "in_stock"
