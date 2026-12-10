@@ -1,6 +1,25 @@
 {
- "generated_at": "2026-12-09T14:44:30+00:00",
+ "generated_at": "2026-12-10T14:41:36+00:00",
  "sales": [
+  {
+   "saleId": 369,
+   "platform": "facebook",
+   "platformLabel": "Facebook Marketplace",
+   "title": "Feit Electric 5/6 in. 2000 Lumens Daylight Dimmable Integrated LED Retrofit Recessed Light Trim Kit - porch pickup, cash under mat",
+   "soldDate": "2026-12-09",
+   "gross": 5.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": null,
+   "profit": null,
+   "allocations": [
+    {
+     "itemId": 5273,
+     "description": "Feit Electric Enhance LED recessed downlight with trim, 5/6 in, 120W replacement (22W), 2000 lumens, 5000K daylight, dimmable",
+     "quantity": 1
+    }
+   ]
+  },
   {
    "saleId": 346,
    "platform": "ebay",
