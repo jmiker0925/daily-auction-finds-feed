@@ -1,6 +1,25 @@
 {
- "generated_at": "2026-12-11T14:44:35+00:00",
+ "generated_at": "2026-12-12T14:44:23+00:00",
  "sales": [
+  {
+   "saleId": 370,
+   "platform": "facebook",
+   "platformLabel": "Facebook Marketplace",
+   "title": "Ryobi ONE+ HP 18V Brushless Cordless AirStrike 30\u00b0 Framing Nailer (Tool Only)",
+   "soldDate": "2026-12-11",
+   "gross": 225.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": 156.86,
+   "profit": 68.14,
+   "allocations": [
+    {
+     "itemId": 876,
+     "description": "Ryobi framing nailer $126.00",
+     "quantity": 1
+    }
+   ]
+  },
   {
    "saleId": 369,
    "platform": "facebook",
