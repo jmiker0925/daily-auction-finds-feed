@@ -1,10 +1,133 @@
 {
- "generated_at": "2026-12-11T14:44:41+00:00",
+ "generated_at": "2026-12-12T14:44:24+00:00",
  "sites": [
   {
    "site": "auctionhub",
    "siteLabel": "Auction HUB",
    "invoices": [
+    {
+     "invoiceId": 4147,
+     "invoiceRef": "1182-3730-1",
+     "purchaseDate": "2026-12-10",
+     "auctionName": "WALKERWORKS & GARLAND HOME CENTER (Auction 1182)",
+     "seller": null,
+     "subtotal": 342.75,
+     "premium": 51.43,
+     "tax": 32.52,
+     "total": 426.7,
+     "items": [
+      {
+       "itemId": 6514,
+       "lotNumber": "191",
+       "description": "M18 FUEL 18V Lithium-Ion Brushless Cordless 1/2 in. Hammer Drill/Driver with 1-xc 5.0 battery and charger",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 166.0,
+       "allInCost": 206.65,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6515,
+       "lotNumber": "240",
+       "description": "USA PRODUCTS GROUPS 723100 ProGrip 31 in. Tarp Strap Blacks",
+       "quantity": 8,
+       "quantitySold": 0,
+       "hammer": 26.0,
+       "allInCost": 32.36,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6516,
+       "lotNumber": "893",
+       "description": "3/8 Pca Supply Line Adapters 0.5 Gpm",
+       "quantity": 45,
+       "quantitySold": 0,
+       "hammer": 0.45,
+       "allInCost": 0.57,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6517,
+       "lotNumber": "1130",
+       "description": "TSP 1-1/2\" Union Coupling Fitting Class 150 Galvanized Silver",
+       "quantity": 20,
+       "quantitySold": 0,
+       "hammer": 13.0,
+       "allInCost": 16.18,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6518,
+       "lotNumber": "1159",
+       "description": "Apollo 1-in x 1-in x 3/4-in Barb Fitting",
+       "quantity": 6,
+       "quantitySold": 0,
+       "hammer": 13.8,
+       "allInCost": 17.18,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6519,
+       "lotNumber": "1340",
+       "description": "Seasons Tub-Shower Rough-In Valve",
+       "quantity": 5,
+       "quantitySold": 0,
+       "hammer": 42.5,
+       "allInCost": 52.92,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6520,
+       "lotNumber": "1344",
+       "description": "6 in. x 6 in. Heavy-Duty Drywall Wall Patch",
+       "quantity": 20,
+       "quantitySold": 0,
+       "hammer": 19.0,
+       "allInCost": 23.66,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6521,
+       "lotNumber": "1447",
+       "description": "Seasons Tub-Shower Rough-In Valve",
+       "quantity": 6,
+       "quantitySold": 0,
+       "hammer": 28.5,
+       "allInCost": 35.48,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6522,
+       "lotNumber": "1641",
+       "description": "mystery box",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 13.0,
+       "allInCost": 16.18,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6523,
+       "lotNumber": "1651",
+       "description": "mystery box",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 10.0,
+       "allInCost": 12.44,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6524,
+       "lotNumber": "1670",
+       "description": "mystery bin",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 10.5,
+       "allInCost": 13.08,
+       "status": "in_stock"
+      }
+     ]
+    },
     {
      "invoiceId": 4139,
      "invoiceRef": "1175-3730-1",
@@ -14074,10 +14197,10 @@
        "lotNumber": "98",
        "description": "Ryobi framing nailer $126.00",
        "quantity": 1,
-       "quantitySold": 0,
+       "quantitySold": 1,
        "hammer": 126.0,
        "allInCost": 156.86,
-       "status": "in_stock"
+       "status": "sold"
       },
       {
        "itemId": 877,
@@ -14813,9 +14936,9 @@
      ]
     }
    ],
-   "invoiceCount": 179,
-   "itemCount": 1248,
-   "totalSpent": 57815.47
+   "invoiceCount": 180,
+   "itemCount": 1259,
+   "totalSpent": 58242.17
   },
   {
    "site": "whatnot",
