@@ -1,6 +1,25 @@
 {
- "generated_at": "2026-12-13T14:44:37+00:00",
+ "generated_at": "2026-12-14T14:44:34+00:00",
  "sales": [
+  {
+   "saleId": 371,
+   "platform": "ebay",
+   "platformLabel": "eBay",
+   "title": "Noritz Crossover Valve Kit Thermal Bypass Hot Water Recirculation",
+   "soldDate": "2026-12-13",
+   "gross": 50.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": null,
+   "profit": null,
+   "allocations": [
+    {
+     "itemId": 6160,
+     "description": "Noritz Crossover Valve Kit CCS-V (99675077)",
+     "quantity": 1
+    }
+   ]
+  },
   {
    "saleId": 370,
    "platform": "facebook",
