@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T14:44:37+00:00",
+ "generated_at": "2026-12-14T14:44:35+00:00",
  "sites": [
   {
    "site": "auctionhub",
@@ -70,10 +70,10 @@
        "itemId": 6519,
        "lotNumber": "1340",
        "description": "Seasons Tub-Shower Rough-In Valve",
-       "quantity": 5,
+       "quantity": 1,
        "quantitySold": 0,
-       "hammer": 42.5,
-       "allInCost": 52.92,
+       "hammer": 8.5,
+       "allInCost": 10.6,
        "status": "in_stock"
       },
       {
@@ -90,10 +90,10 @@
        "itemId": 6521,
        "lotNumber": "1447",
        "description": "Seasons Tub-Shower Rough-In Valve",
-       "quantity": 6,
+       "quantity": 1,
        "quantitySold": 0,
-       "hammer": 28.5,
-       "allInCost": 35.48,
+       "hammer": 4.75,
+       "allInCost": 5.93,
        "status": "in_stock"
       },
       {
@@ -124,6 +124,96 @@
        "quantitySold": 0,
        "hammer": 10.5,
        "allInCost": 13.08,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6788,
+       "lotNumber": "1340",
+       "description": "Seasons Tub-Shower Rough-In Valve",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 8.5,
+       "allInCost": 10.58,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6789,
+       "lotNumber": "1340",
+       "description": "Seasons Tub-Shower Rough-In Valve",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 8.5,
+       "allInCost": 10.58,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6790,
+       "lotNumber": "1340",
+       "description": "Seasons Tub-Shower Rough-In Valve",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 8.5,
+       "allInCost": 10.58,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6791,
+       "lotNumber": "1340",
+       "description": "Seasons Tub-Shower Rough-In Valve",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 8.5,
+       "allInCost": 10.58,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6792,
+       "lotNumber": "1447",
+       "description": "Seasons Tub-Shower Rough-In Valve",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 4.75,
+       "allInCost": 5.91,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6793,
+       "lotNumber": "1447",
+       "description": "Seasons Tub-Shower Rough-In Valve",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 4.75,
+       "allInCost": 5.91,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6794,
+       "lotNumber": "1447",
+       "description": "Seasons Tub-Shower Rough-In Valve",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 4.75,
+       "allInCost": 5.91,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6795,
+       "lotNumber": "1447",
+       "description": "Seasons Tub-Shower Rough-In Valve",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 4.75,
+       "allInCost": 5.91,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 6796,
+       "lotNumber": "1447",
+       "description": "Seasons Tub-Shower Rough-In Valve",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 4.75,
+       "allInCost": 5.91,
        "status": "in_stock"
       }
      ]
@@ -14937,7 +15027,7 @@
     }
    ],
    "invoiceCount": 180,
-   "itemCount": 1259,
+   "itemCount": 1268,
    "totalSpent": 58242.17
   },
   {
