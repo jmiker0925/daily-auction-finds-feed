@@ -1,10 +1,183 @@
 {
- "generated_at": "2026-12-14T14:44:35+00:00",
+ "generated_at": "2026-12-15T14:45:55+00:00",
  "sites": [
   {
    "site": "auctionhub",
    "siteLabel": "Auction HUB",
    "invoices": [
+    {
+     "invoiceId": 4148,
+     "invoiceRef": "1185-3730-1",
+     "purchaseDate": "2026-12-13",
+     "auctionName": "ASSET RECOVERY AND GARLAND HOME CENTER (Auction 1185)",
+     "seller": null,
+     "subtotal": 127.77,
+     "premium": 19.17,
+     "tax": 12.12,
+     "total": 159.06,
+     "items": [
+      {
+       "itemId": 7350,
+       "lotNumber": "775",
+       "description": "Lot of miscellaneous items",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 0.76,
+       "allInCost": 0.94,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 7351,
+       "lotNumber": "1436",
+       "description": "Ramset Cobra+ 0.27 Caliber Semi-Automatic Powder-Actuated Tool",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 32.0,
+       "allInCost": 39.84,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 7352,
+       "lotNumber": "1788",
+       "description": "Weiler abrasive flap discs (model 50810)",
+       "quantity": 10,
+       "quantitySold": 0,
+       "hammer": 10.1,
+       "allInCost": 12.58,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 7353,
+       "lotNumber": "1790",
+       "description": "Weiler abrasive flap discs (model 50810)",
+       "quantity": 10,
+       "quantitySold": 0,
+       "hammer": 10.1,
+       "allInCost": 12.58,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 7354,
+       "lotNumber": "1792",
+       "description": "Weiler abrasive flap discs (model 50810)",
+       "quantity": 10,
+       "quantitySold": 0,
+       "hammer": 10.1,
+       "allInCost": 12.58,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 7355,
+       "lotNumber": "1823",
+       "description": "Box of miscellaneous items",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 0.01,
+       "allInCost": 0.01,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 7356,
+       "lotNumber": "1824",
+       "description": "Box of miscellaneous items",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.26,
+       "allInCost": 1.57,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 7357,
+       "lotNumber": "1828",
+       "description": "Box of miscellaneous items",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 3.26,
+       "allInCost": 4.06,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 7358,
+       "lotNumber": "1864",
+       "description": "Rain Bird CP100 Heavy Duty In-Line Valve (1\")",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 6.5,
+       "allInCost": 8.1,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 7359,
+       "lotNumber": "1874",
+       "description": "Brinks 3-1/8 in. (80 mm) Stainless-Steel Discus 4-Dial Resettable Combination Padlock 2-Pack",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 8.01,
+       "allInCost": 9.97,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 7360,
+       "lotNumber": "1896",
+       "description": "Box of miscellaneous items",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 2.01,
+       "allInCost": 2.5,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 7361,
+       "lotNumber": "1928",
+       "description": "Sylvania (LEDVANCE) RT4 4-inch LED retrofit recessed downlight 12-pack",
+       "quantity": 2,
+       "quantitySold": 0,
+       "hammer": 2.02,
+       "allInCost": 2.51,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 7362,
+       "lotNumber": "1929",
+       "description": "Sylvania (LEDVANCE) RT4 4-inch LED retrofit recessed downlight 12-pack",
+       "quantity": 2,
+       "quantitySold": 0,
+       "hammer": 2.02,
+       "allInCost": 2.51,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 7363,
+       "lotNumber": "1932",
+       "description": "Sylvania (LEDVANCE) RT4 4-inch LED retrofit recessed downlight 12-pack",
+       "quantity": 2,
+       "quantitySold": 0,
+       "hammer": 3.02,
+       "allInCost": 3.76,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 7364,
+       "lotNumber": "2016",
+       "description": "Red Head heavy-duty concrete wedge anchors 3/4'' x 5-1/2'' 10pc",
+       "quantity": 7,
+       "quantitySold": 0,
+       "hammer": 35.07,
+       "allInCost": 43.65,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 7365,
+       "lotNumber": "2085",
+       "description": "Red Head Trubolt 3/4\" x 5-1/2\" wedge anchors",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 1.26,
+       "allInCost": 1.57,
+       "status": "in_stock"
+      }
+     ]
+    },
     {
      "invoiceId": 4147,
      "invoiceRef": "1182-3730-1",
@@ -29,11 +202,11 @@
       {
        "itemId": 6515,
        "lotNumber": "240",
-       "description": "USA PRODUCTS GROUPS 723100 ProGrip 31 in. Tarp Strap Blacks",
-       "quantity": 8,
+       "description": "USA PRODUCTS GROUPS 723100 ProGrip 31 in. Tarp Strap Blacks - 2-packs",
+       "quantity": 6,
        "quantitySold": 0,
-       "hammer": 26.0,
-       "allInCost": 32.36,
+       "hammer": 19.5,
+       "allInCost": 24.27,
        "status": "in_stock"
       },
       {
@@ -214,6 +387,16 @@
        "quantitySold": 0,
        "hammer": 4.75,
        "allInCost": 5.91,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 7370,
+       "lotNumber": "240",
+       "description": "USA PRODUCTS GROUPS 722100 ProGrip 21 in. Tarp Strap Blacks - 2-packs",
+       "quantity": 2,
+       "quantitySold": 0,
+       "hammer": 6.5,
+       "allInCost": 8.09,
        "status": "in_stock"
       }
      ]
@@ -15026,9 +15209,9 @@
      ]
     }
    ],
-   "invoiceCount": 180,
-   "itemCount": 1268,
-   "totalSpent": 58242.17
+   "invoiceCount": 181,
+   "itemCount": 1285,
+   "totalSpent": 58401.23
   },
   {
    "site": "whatnot",
