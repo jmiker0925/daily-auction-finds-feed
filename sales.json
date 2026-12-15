@@ -1,6 +1,44 @@
 {
- "generated_at": "2026-12-14T14:44:34+00:00",
+ "generated_at": "2026-12-15T14:45:41+00:00",
  "sales": [
+  {
+   "saleId": 373,
+   "platform": "facebook",
+   "platformLabel": "Facebook Marketplace",
+   "title": "Ryobi FVD01 4V USB Lithium Screwdriver",
+   "soldDate": "2026-12-14",
+   "gross": 10.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": null,
+   "profit": null,
+   "allocations": [
+    {
+     "itemId": 6201,
+     "description": "Ryobi FVD01 4V USB Lithium Screwdriver x5",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "saleId": 372,
+   "platform": "facebook",
+   "platformLabel": "Facebook Marketplace",
+   "title": "Tapcon 225-pack boxes x2 - backstock",
+   "soldDate": "2026-12-13",
+   "gross": 60.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": null,
+   "profit": null,
+   "allocations": [
+    {
+     "itemId": 7371,
+     "description": "Tapcon concrete screw anchors, 225-pack box (backstock)",
+     "quantity": 2
+    }
+   ]
+  },
   {
    "saleId": 371,
    "platform": "ebay",
