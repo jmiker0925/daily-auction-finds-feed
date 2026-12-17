@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T14:44:45+00:00",
+ "generated_at": "2026-12-17T14:46:08+00:00",
  "sites": [
   {
    "site": "auctionhub",
@@ -66891,10 +66891,10 @@
        "lotNumber": "186330778",
        "description": "RIDGID micro CA-25 inspection camera (camera, cable, manual, case)",
        "quantity": 1,
-       "quantitySold": 0,
+       "quantitySold": 1,
        "hammer": 65.98,
        "allInCost": 71.42,
-       "status": "in_stock"
+       "status": "sold"
       }
      ]
     },
