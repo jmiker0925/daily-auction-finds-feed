@@ -1,6 +1,44 @@
 {
- "generated_at": "2026-12-18T14:44:27+00:00",
+ "generated_at": "2026-12-19T14:44:16+00:00",
  "sales": [
+  {
+   "saleId": 377,
+   "platform": "facebook",
+   "platformLabel": "Facebook Marketplace",
+   "title": "Ironton 4-Pack 4in. Rubber Casters - 2 Swivel with Brake, 2 Rigid",
+   "soldDate": "2026-12-18",
+   "gross": 20.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": 13.38,
+   "profit": 6.62,
+   "allocations": [
+    {
+     "itemId": 6042,
+     "description": "4 in rubber casters - 4 pack",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "saleId": 376,
+   "platform": "facebook",
+   "platformLabel": "Facebook Marketplace",
+   "title": "Husky 19 in. Pro Tool Backpack",
+   "soldDate": "2026-12-18",
+   "gross": 50.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": null,
+   "profit": null,
+   "allocations": [
+    {
+     "itemId": 38,
+     "description": "Husky 19\" pro tool backpack $24.00/$25.00/$26.74/$25.74",
+     "quantity": 1
+    }
+   ]
+  },
   {
    "saleId": 375,
    "platform": "facebook",
