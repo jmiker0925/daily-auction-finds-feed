@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T14:44:31+00:00",
+ "generated_at": "2026-12-19T14:44:16+00:00",
  "sites": [
   {
    "site": "auctionhub",
@@ -607,10 +607,10 @@
        "lotNumber": "834",
        "description": "4 in rubber casters - 4 pack",
        "quantity": 1,
-       "quantitySold": 0,
+       "quantitySold": 1,
        "hammer": 10.75,
        "allInCost": 13.38,
-       "status": "in_stock"
+       "status": "sold"
       },
       {
        "itemId": 6043,
@@ -4227,10 +4227,10 @@
        "lotNumber": "74/114/115/116",
        "description": "Husky 19\" pro tool backpack $24.00/$25.00/$26.74/$25.74",
        "quantity": 4,
-       "quantitySold": 3,
+       "quantitySold": 4,
        "hammer": 101.48,
        "allInCost": 126.33,
-       "status": "in_stock"
+       "status": "sold"
       },
       {
        "itemId": 39,
