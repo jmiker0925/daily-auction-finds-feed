@@ -1,6 +1,44 @@
 {
- "generated_at": "2026-12-20T14:44:17+00:00",
+ "generated_at": "2026-12-21T14:45:04+00:00",
  "sales": [
+  {
+   "saleId": 379,
+   "platform": "facebook",
+   "platformLabel": "Facebook Marketplace",
+   "title": "Ryobi 40V Blower Kit RY40LB01, 550 CFM / 120 MPH, with Battery and Charger",
+   "soldDate": "2026-12-20",
+   "gross": 80.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": null,
+   "profit": null,
+   "allocations": [
+    {
+     "itemId": 5622,
+     "description": "Ryobi 40V Blower, 550 CFM / 120 MPH, with Battery and Charger Kit (RY40LB01)",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "saleId": 378,
+   "platform": "facebook",
+   "platformLabel": "Facebook Marketplace",
+   "title": "SENIX X2 20-volt 1/4-in Brushless Cordless Impact Driver Kit",
+   "soldDate": "2026-12-20",
+   "gross": 40.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": 37.35,
+   "profit": 2.65,
+   "allocations": [
+    {
+     "itemId": 1032,
+     "description": "Senix 20V Max brushless 1/4\" impact driver kit PDIX2-M2 x6",
+     "quantity": 1
+    }
+   ]
+  },
   {
    "saleId": 377,
    "platform": "facebook",
