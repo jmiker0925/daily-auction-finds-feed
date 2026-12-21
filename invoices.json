@@ -1,10 +1,63 @@
 {
- "generated_at": "2026-12-20T14:44:18+00:00",
+ "generated_at": "2026-12-21T14:45:07+00:00",
  "sites": [
   {
    "site": "auctionhub",
    "siteLabel": "Auction HUB",
    "invoices": [
+    {
+     "invoiceId": 4149,
+     "invoiceRef": "1192-3730-1",
+     "purchaseDate": "2026-12-20",
+     "auctionName": "THOMS TRADING POST (Auction 1192)",
+     "seller": null,
+     "subtotal": 28.25,
+     "premium": 4.24,
+     "tax": 2.69,
+     "total": 35.18,
+     "items": [
+      {
+       "itemId": 9798,
+       "lotNumber": "761",
+       "description": "Folding Portable Outdoor Camping Chair with Cupholder in Teal and Gray",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 2.5,
+       "allInCost": 3.12,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 9799,
+       "lotNumber": "762",
+       "description": "Folding Portable Outdoor Camping Chair with Cupholder in Teal and Gray",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 2.25,
+       "allInCost": 2.81,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 9800,
+       "lotNumber": "859",
+       "description": "Craftsman V20 18-Gauge Cordless Brad Nailer (Tool Only)",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 10.75,
+       "allInCost": 13.38,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 9801,
+       "lotNumber": "893",
+       "description": "DeWALT DW317 Corded Variable Speed Orbital Jig Saw with Hard Case and Kobalt DMP-32 Pocket Multimeter",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 12.75,
+       "allInCost": 15.87,
+       "status": "in_stock"
+      }
+     ]
+    },
     {
      "invoiceId": 4148,
      "invoiceRef": "1185-3730-1",
@@ -15209,9 +15262,9 @@
      ]
     }
    ],
-   "invoiceCount": 181,
-   "itemCount": 1285,
-   "totalSpent": 58401.23
+   "invoiceCount": 182,
+   "itemCount": 1289,
+   "totalSpent": 58436.41
   },
   {
    "site": "whatnot",
@@ -92034,10 +92087,10 @@
        "lotNumber": "1050990560",
        "description": "Senix 20V Max brushless 1/4\" impact driver kit PDIX2-M2 x6",
        "quantity": 1,
-       "quantitySold": 0,
+       "quantitySold": 1,
        "hammer": 30.0,
        "allInCost": 37.35,
-       "status": "in_stock"
+       "status": "sold"
       },
       {
        "itemId": 1033,
