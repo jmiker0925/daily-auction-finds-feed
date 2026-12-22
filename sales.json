@@ -1,6 +1,25 @@
 {
- "generated_at": "2026-12-21T14:45:04+00:00",
+ "generated_at": "2026-12-22T14:44:58+00:00",
  "sales": [
+  {
+   "saleId": 380,
+   "platform": "facebook",
+   "platformLabel": "Facebook Marketplace",
+   "title": "Gearwrench 1/2\" Drive 12 Point Shallow Sockets",
+   "soldDate": "2026-12-21",
+   "gross": 25.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": null,
+   "profit": null,
+   "allocations": [
+    {
+     "itemId": 5417,
+     "description": "Gearwrench 1/2 in. Drive 12 Point Shallow Sockets (13 metric, 20-36mm)",
+     "quantity": 1
+    }
+   ]
+  },
   {
    "saleId": 379,
    "platform": "facebook",
