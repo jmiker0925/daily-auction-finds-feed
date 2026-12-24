@@ -1,6 +1,44 @@
 {
- "generated_at": "2026-12-23T14:44:04+00:00",
+ "generated_at": "2026-12-24T14:44:33+00:00",
  "sales": [
+  {
+   "saleId": 383,
+   "platform": "facebook",
+   "platformLabel": "Facebook Marketplace",
+   "title": "Ryobi P2507 18V ONE+ HP Brushless Whisper Series 12 in. Chainsaw, tool only (no battery/charger)",
+   "soldDate": "2026-12-23",
+   "gross": 65.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": null,
+   "profit": null,
+   "allocations": [
+    {
+     "itemId": 5629,
+     "description": "Ryobi P2507 18V ONE+ HP Brushless Whisper Series 12 in. Chainsaw (tool only)",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "saleId": 382,
+   "platform": "facebook",
+   "platformLabel": "Facebook Marketplace",
+   "title": "Ryobi ONE+ 18V 6 in. Pruning Chainsaw PCLCW01B - Tool Only - New in Box",
+   "soldDate": "2026-12-23",
+   "gross": 50.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": null,
+   "profit": null,
+   "allocations": [
+    {
+     "itemId": 5990,
+     "description": "Ryobi ONE+ 18V 6 in. Pruning Mini Chainsaw PCLCW01B (tool only) \u2014 NEW IN BOX",
+     "quantity": 1
+    }
+   ]
+  },
   {
    "saleId": 381,
    "platform": "ebay",
