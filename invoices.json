@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T14:44:42+00:00",
+ "generated_at": "2026-12-27T14:44:31+00:00",
  "sites": [
   {
    "site": "auctionhub",
@@ -7625,10 +7625,10 @@
        "lotNumber": "1579",
        "description": "Armstrong pump $96.00",
        "quantity": 1,
-       "quantitySold": 0,
+       "quantitySold": 1,
        "hammer": 96.0,
        "allInCost": 119.5,
-       "status": "in_stock"
+       "status": "sold"
       },
       {
        "itemId": 315,
