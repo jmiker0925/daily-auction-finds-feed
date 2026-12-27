@@ -1,6 +1,44 @@
 {
- "generated_at": "2026-12-26T14:44:42+00:00",
+ "generated_at": "2026-12-27T14:44:31+00:00",
  "sales": [
+  {
+   "saleId": 387,
+   "platform": "facebook",
+   "platformLabel": "Facebook Marketplace",
+   "title": "Armstrong Series S S-25 BF Circulator Pump 174031MF-013 1/12 HP Bronze",
+   "soldDate": "2026-12-26",
+   "gross": 350.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": 119.5,
+   "profit": 230.5,
+   "allocations": [
+    {
+     "itemId": 314,
+     "description": "Armstrong pump $96.00",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "saleId": 386,
+   "platform": "facebook",
+   "platformLabel": "Facebook Marketplace",
+   "title": "Ryobi FVD01 4V USB Lithium Screwdriver",
+   "soldDate": "2026-12-26",
+   "gross": 13.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": null,
+   "profit": null,
+   "allocations": [
+    {
+     "itemId": 6201,
+     "description": "Ryobi FVD01 4V USB Lithium Screwdriver x5",
+     "quantity": 1
+    }
+   ]
+  },
   {
    "saleId": 385,
    "platform": "facebook",
