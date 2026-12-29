@@ -1,6 +1,25 @@
 {
- "generated_at": "2026-12-28T14:44:31+00:00",
+ "generated_at": "2026-12-29T14:57:10+00:00",
  "sales": [
+  {
+   "saleId": 388,
+   "platform": "facebook",
+   "platformLabel": "Facebook Marketplace",
+   "title": "Ryobi FVD01 4V USB Lithium Screwdriver",
+   "soldDate": "2026-12-28",
+   "gross": 24.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": null,
+   "profit": null,
+   "allocations": [
+    {
+     "itemId": 6201,
+     "description": "Ryobi FVD01 4V USB Lithium Screwdriver x6",
+     "quantity": 2
+    }
+   ]
+  },
   {
    "saleId": 387,
    "platform": "facebook",
