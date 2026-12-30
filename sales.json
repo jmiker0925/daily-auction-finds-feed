@@ -1,6 +1,44 @@
 {
- "generated_at": "2026-12-29T14:57:10+00:00",
+ "generated_at": "2026-12-30T14:44:31+00:00",
  "sales": [
+  {
+   "saleId": 390,
+   "platform": "facebook",
+   "platformLabel": "Facebook Marketplace",
+   "title": "SeeSii Cordless 2-in-1 Straight and Pistol Grip Grease Gun Kit",
+   "soldDate": "2026-12-29",
+   "gross": 60.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": 27.84,
+   "profit": 32.16,
+   "allocations": [
+    {
+     "itemId": 4057,
+     "description": "SeeSii SL-LD-B003 21V cordless grease gun kit (tool, battery, charger, hose, gloves, manual, case)",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "saleId": 389,
+   "platform": "facebook",
+   "platformLabel": "Facebook Marketplace",
+   "title": "Milwaukee M18 FUEL Case Only - Fits 2804-22 Hammer Drill Kit",
+   "soldDate": "2026-12-29",
+   "gross": 5.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": null,
+   "profit": null,
+   "allocations": [
+    {
+     "itemId": 5753,
+     "description": "Milwaukee M18 FUEL Hard Case ONLY \u2014 fits 2804-22 1/2 in. Hammer Drill/Driver Kit (empty case, no tool)",
+     "quantity": 1
+    }
+   ]
+  },
   {
    "saleId": 388,
    "platform": "facebook",
