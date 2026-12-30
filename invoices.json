@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T14:57:17+00:00",
+ "generated_at": "2026-12-30T14:44:41+00:00",
  "sites": [
   {
    "site": "auctionhub",
@@ -4501,11 +4501,21 @@
       {
        "itemId": 59,
        "lotNumber": "1084",
-       "description": "Woodford freeze-resistant sillcock 2\u00d7$45.15=$90.30",
-       "quantity": 2,
+       "description": "Woodford 19CP-12 Freezeless Wall Faucet, 12 in, 1/2 in female sweat / 1/2 in male pipe thread, CP inlet",
+       "quantity": 1,
        "quantitySold": 0,
-       "hammer": 90.3,
-       "allInCost": 112.4,
+       "hammer": 45.15,
+       "allInCost": 56.2,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 12969,
+       "lotNumber": "1084",
+       "description": "Woodford 19CP-12 Freezeless Wall Faucet, 12 in, 1/2 in female sweat / 1/2 in male pipe thread, CP inlet",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 45.15,
+       "allInCost": 56.2,
        "status": "in_stock"
       }
      ]
@@ -4812,11 +4822,11 @@
       {
        "itemId": 81,
        "lotNumber": "600",
-       "description": "12\" frost-proof sillcock 5\u00d7$7.00=$35.00",
-       "quantity": 5,
+       "description": "Hammond Valve #38 frost-proof sillcock, 12 in, 1/2 in threaded/solder, 150 LB WWP",
+       "quantity": 1,
        "quantitySold": 0,
-       "hammer": 35.0,
-       "allInCost": 43.57,
+       "hammer": 7.0,
+       "allInCost": 8.71,
        "status": "in_stock"
       },
       {
@@ -4927,6 +4937,46 @@
        "quantitySold": 0,
        "hammer": 37.2,
        "allInCost": 46.31,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 12965,
+       "lotNumber": "600",
+       "description": "Hammond Valve #38 frost-proof sillcock, 12 in, 1/2 in threaded/solder, 150 LB WWP",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 7.0,
+       "allInCost": 8.72,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 12966,
+       "lotNumber": "600",
+       "description": "Hammond Valve #38 frost-proof sillcock, 12 in, 1/2 in threaded/solder, 150 LB WWP",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 7.0,
+       "allInCost": 8.72,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 12967,
+       "lotNumber": "600",
+       "description": "Hammond Valve #38 frost-proof sillcock, 12 in, 1/2 in threaded/solder, 150 LB WWP",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 7.0,
+       "allInCost": 8.71,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 12968,
+       "lotNumber": "600",
+       "description": "Hammond Valve #38 frost-proof sillcock, 12 in, 1/2 in threaded/solder, 150 LB WWP",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 7.0,
+       "allInCost": 8.71,
        "status": "in_stock"
       }
      ]
@@ -6076,11 +6126,11 @@
       {
        "itemId": 184,
        "lotNumber": "656",
-       "description": "Hammond sillcocks 22\u00d7$6.49=$142.78",
-       "quantity": 22,
+       "description": "Hammond Valve #38 frost-proof sillcock, 6 in, 1/2 in threaded/solder, 150 LB WWP",
+       "quantity": 1,
        "quantitySold": 0,
-       "hammer": 142.78,
-       "allInCost": 177.74,
+       "hammer": 6.49,
+       "allInCost": 8.08,
        "status": "in_stock"
       },
       {
@@ -6121,6 +6171,216 @@
        "quantitySold": 0,
        "hammer": 23.95,
        "allInCost": 29.81,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 12944,
+       "lotNumber": "656",
+       "description": "Hammond Valve #38 frost-proof sillcock, 6 in, 1/2 in threaded/solder, 150 LB WWP",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 6.49,
+       "allInCost": 8.08,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 12945,
+       "lotNumber": "656",
+       "description": "Hammond Valve #38 frost-proof sillcock, 6 in, 1/2 in threaded/solder, 150 LB WWP",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 6.49,
+       "allInCost": 8.08,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 12946,
+       "lotNumber": "656",
+       "description": "Hammond Valve #38 frost-proof sillcock, 6 in, 1/2 in threaded/solder, 150 LB WWP",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 6.49,
+       "allInCost": 8.08,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 12947,
+       "lotNumber": "656",
+       "description": "Hammond Valve #38 frost-proof sillcock, 6 in, 1/2 in threaded/solder, 150 LB WWP",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 6.49,
+       "allInCost": 8.08,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 12948,
+       "lotNumber": "656",
+       "description": "Hammond Valve #38 frost-proof sillcock, 6 in, 1/2 in threaded/solder, 150 LB WWP",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 6.49,
+       "allInCost": 8.08,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 12949,
+       "lotNumber": "656",
+       "description": "Hammond Valve #38 frost-proof sillcock, 6 in, 1/2 in threaded/solder, 150 LB WWP",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 6.49,
+       "allInCost": 8.08,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 12950,
+       "lotNumber": "656",
+       "description": "Hammond Valve #38 frost-proof sillcock, 6 in, 1/2 in threaded/solder, 150 LB WWP",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 6.49,
+       "allInCost": 8.08,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 12951,
+       "lotNumber": "656",
+       "description": "Hammond Valve #38 frost-proof sillcock, 6 in, 1/2 in threaded/solder, 150 LB WWP",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 6.49,
+       "allInCost": 8.08,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 12952,
+       "lotNumber": "656",
+       "description": "Hammond Valve #38 frost-proof sillcock, 6 in, 1/2 in threaded/solder, 150 LB WWP",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 6.49,
+       "allInCost": 8.08,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 12953,
+       "lotNumber": "656",
+       "description": "Hammond Valve #38 frost-proof sillcock, 6 in, 1/2 in threaded/solder, 150 LB WWP",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 6.49,
+       "allInCost": 8.08,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 12954,
+       "lotNumber": "656",
+       "description": "Hammond Valve #38 frost-proof sillcock, 6 in, 1/2 in threaded/solder, 150 LB WWP",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 6.49,
+       "allInCost": 8.08,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 12955,
+       "lotNumber": "656",
+       "description": "Hammond Valve #38 frost-proof sillcock, 6 in, 1/2 in threaded/solder, 150 LB WWP",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 6.49,
+       "allInCost": 8.08,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 12956,
+       "lotNumber": "656",
+       "description": "Hammond Valve #38 frost-proof sillcock, 6 in, 1/2 in threaded/solder, 150 LB WWP",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 6.49,
+       "allInCost": 8.08,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 12957,
+       "lotNumber": "656",
+       "description": "Hammond Valve #38 frost-proof sillcock, 6 in, 1/2 in threaded/solder, 150 LB WWP",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 6.49,
+       "allInCost": 8.08,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 12958,
+       "lotNumber": "656",
+       "description": "Hammond Valve #38 frost-proof sillcock, 6 in, 1/2 in threaded/solder, 150 LB WWP",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 6.49,
+       "allInCost": 8.08,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 12959,
+       "lotNumber": "656",
+       "description": "Hammond Valve #38 frost-proof sillcock, 6 in, 1/2 in threaded/solder, 150 LB WWP",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 6.49,
+       "allInCost": 8.08,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 12960,
+       "lotNumber": "656",
+       "description": "Hammond Valve #38 frost-proof sillcock, 6 in, 1/2 in threaded/solder, 150 LB WWP",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 6.49,
+       "allInCost": 8.08,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 12961,
+       "lotNumber": "656",
+       "description": "Hammond Valve #38 frost-proof sillcock, 6 in, 1/2 in threaded/solder, 150 LB WWP",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 6.49,
+       "allInCost": 8.08,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 12962,
+       "lotNumber": "656",
+       "description": "Hammond Valve #38 frost-proof sillcock, 6 in, 1/2 in threaded/solder, 150 LB WWP",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 6.49,
+       "allInCost": 8.08,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 12963,
+       "lotNumber": "656",
+       "description": "Hammond Valve #38 frost-proof sillcock, 6 in, 1/2 in threaded/solder, 150 LB WWP",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 6.49,
+       "allInCost": 8.07,
+       "status": "in_stock"
+      },
+      {
+       "itemId": 12964,
+       "lotNumber": "656",
+       "description": "Hammond Valve #38 frost-proof sillcock, 6 in, 1/2 in threaded/solder, 150 LB WWP",
+       "quantity": 1,
+       "quantitySold": 0,
+       "hammer": 6.49,
+       "allInCost": 8.07,
        "status": "in_stock"
       }
      ]
@@ -15263,7 +15523,7 @@
     }
    ],
    "invoiceCount": 182,
-   "itemCount": 1289,
+   "itemCount": 1315,
    "totalSpent": 58436.41
   },
   {
@@ -25061,10 +25321,10 @@
        "lotNumber": "742866718",
        "description": "SeeSii SL-LD-B003 21V cordless grease gun kit (tool, battery, charger, hose, gloves, manual, case)",
        "quantity": 1,
-       "quantitySold": 0,
+       "quantitySold": 1,
        "hammer": 27.84,
        "allInCost": 27.84,
-       "status": "in_stock"
+       "status": "sold"
       }
      ]
     },
