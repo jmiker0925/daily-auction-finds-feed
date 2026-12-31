@@ -1,6 +1,25 @@
 {
- "generated_at": "2026-12-30T14:44:31+00:00",
+ "generated_at": "2026-12-31T14:44:30+00:00",
  "sales": [
+  {
+   "saleId": 391,
+   "platform": "facebook",
+   "platformLabel": "Facebook Marketplace",
+   "title": "Everbilt 809890 5/16 in. x 150 ft Vinyl Coated Wire Rope - New",
+   "soldDate": "2026-12-30",
+   "gross": 200.0,
+   "fees": 0,
+   "shipping": 0,
+   "costBasis": 80.0,
+   "profit": 120.0,
+   "allocations": [
+    {
+     "itemId": 558,
+     "description": "wire rope $16.00 ea",
+     "quantity": 5
+    }
+   ]
+  },
   {
    "saleId": 390,
    "platform": "facebook",
