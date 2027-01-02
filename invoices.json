@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T14:44:43+00:00",
+ "generated_at": "2027-01-02T14:45:10+00:00",
  "sites": [
   {
    "site": "auctionhub",
@@ -10913,7 +10913,7 @@
        "quantitySold": 0,
        "hammer": 48.0,
        "allInCost": 59.76,
-       "status": "in_stock"
+       "status": "sold"
       }
      ]
     },
